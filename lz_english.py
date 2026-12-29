@@ -125,8 +125,18 @@ def stop_app():
 
 def start_app(vdir):
     exe = os.path.join(vdir, "LegionZone.exe")
-    if os.path.exists(exe):
-        subprocess.Popen([exe], cwd=vdir, close_fds=True)
+    if not os.path.exists(exe):
+        return
+    # Start it through Explorer: that runs Legion Zone as a normal (non-admin)
+    # app with a clean environment. Launching it directly from the packaged exe
+    # passes on PyInstaller's DLL search path and env vars, and it fails to start.
+    env = {k: v for k, v in os.environ.items() if not k.startswith(("_MEI", "_PYI"))}
+    try:
+        ctypes.windll.kernel32.SetDllDirectoryW(None)
+    except Exception:
+        pass
+    windir = os.environ.get("WINDIR", r"C:\Windows")
+    subprocess.Popen([os.path.join(windir, "explorer.exe"), exe], cwd=windir, env=env, close_fds=True)
 
 
 def install(vdir, restart):
