@@ -1,6 +1,6 @@
-# Legion Zone English Patch
+# Legion Tweak
 
-An unofficial English translation for **Lenovo Legion Zone** (拯救者 Legion Zone), the control app that ships with China-market Legion laptops such as the Legion Y7000P / Y9000P series. Legion Zone has no English option, so this patch replaces the Chinese interface text with English.
+**Legion Zone in English.** An unofficial English translation for **Lenovo Legion Zone** (拯救者 Legion Zone), the control app that ships with China-market Legion laptops such as the Legion Y7000P / Y9000P series. Legion Zone has no English option, so this patch replaces the Chinese interface text with English.
 
 > Not affiliated with or endorsed by Lenovo. Use at your own risk. Your original files are backed up and can be restored anytime.
 
