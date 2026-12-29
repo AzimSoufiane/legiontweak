@@ -4,6 +4,28 @@
 
 > Not affiliated with or endorsed by Lenovo. Use at your own risk. Your original files are backed up and can be restored anytime.
 
+[![Build release](https://github.com/AzimSoufiane/legiontweak/actions/workflows/release.yml/badge.svg)](https://github.com/AzimSoufiane/legiontweak/actions/workflows/release.yml)
+
+## What it does and doesn't do
+
+**It does:**
+
+- Change interface text in Legion Zone's own folder (`Program Files (x86)\Lenovo\LegionZone`), nothing else on your system
+- Back up every file before changing it, to `C:\ProgramData\LegionZoneEnglish\backup`
+- Close Legion Zone while patching and reopen it afterwards
+- Undo everything with one click (**Restore original**)
+
+**It doesn't:**
+
+- Connect to the internet. The code has no network functions at all.
+- Collect or send any data
+- Install drivers or services, change the registry, or run at startup
+- Touch Legion Zone's settings, your fan curves, BIOS or anything else
+
+It asks for administrator rights only because Windows protects files in `Program Files`.
+
+The whole tool is one readable Python file, [`lz_english.py`](lz_english.py) (about 240 lines), plus the translation table. You're welcome to read it before running it.
+
 ## What gets translated
 
 About 3,300 interface texts, including:
@@ -33,6 +55,22 @@ Some text will stay Chinese:
 Legion Zone closes, gets patched, and opens again in English.
 
 Windows SmartScreen may warn that the app is from an unknown publisher, because the exe isn't code-signed. Click **More info → Run anyway**, or use the Python version below if you prefer to run the source yourself.
+
+### Verify the download
+
+The exe isn't built on anyone's PC: [GitHub Actions](.github/workflows/release.yml) builds it from the public code in this repository for every release and signs a build attestation. To check that your download really came from this repository's code, unmodified:
+
+```
+gh attestation verify LegionTweak.exe --repo AzimSoufiane/legiontweak
+```
+
+(needs the [GitHub CLI](https://cli.github.com/)). Every release also includes `LegionTweak.exe.sha256` to compare against:
+
+```
+certutil -hashfile LegionTweak.exe SHA256
+```
+
+Some antivirus engines flag exes made with PyInstaller (the tool that packages Python scripts into an exe) as suspicious even when they're harmless. If yours does, check the attestation above, or run the Python version from source instead.
 
 ### Without the exe (Python)
 
