@@ -1,0 +1,3279 @@
+# Legion Zone English translation
+# Format: original Chinese text<TAB>English text. Lines starting with # are comments.
+# Leading/trailing spaces and \n sequences of the original are kept automatically.
+ （限免）	(Free for limited time)
+ ，你可在游戏详情进行功能设置	, you can configure features in game details
+ MHz，显存超频 	 MHz, VRAM overclock
+ 下载失败	Download failed
+ 下载进度 	Download progress
+ 分 	min
+ 到期	expires
+ 好的，小天已经帮您	OK, Xiaotian has
+ 好的，小天已经帮您 	OK, Xiaotian has
+ 安装中	Installing
+ 屏光同步。 	screen-light sync.
+ 已暂停，进度 	Paused, progress
+ 已过期	Expired
+---- 平均时长	---- Average duration
+ 张	 images
+ 张，共 	 images, total
+ 时 	h
+ 暂不支持卸载	Uninstall not supported yet
+ 添加	Add
+ 电压	Voltage
+ 电池温度	Battery temperature
+ 百分之百	100 percent
+ 磁盘空间，游戏可在游戏中心随时重新安装	 disk space; games can be reinstalled anytime in Game Center
+ 秒	s
+ 等待中	Waiting
+ 设置	Settings
+ 超能模式。 	Super mode.
+ 退出【屏光同步】视频播放	Exit [Screen-Light Sync] video
+ 退出【新手引导】视频播放	Exit [Beginner Guide] video
+      \r\n            结束时间：	End time:
+      \r\n            记录时长：	Recording duration:
+  超过使用野兽模式	 exceeded Beast Mode usage
+ 首页\r\n  	Home
+${a}年${Number(o)}月${Number(n)}日	${Number(o)}/${Number(n)}/${a}
+${e.name} 可用 ${(e.free/vi).toFixed(1)}GB，共 ${(e.total/vi).toFixed(1)}GB	${e.name} free ${(e.free/vi).toFixed(1)}GB of ${(e.total/vi).toFixed(1)}GB
+${e}，下载完成后可${this.recordingFlow?	${e}, after download you can ${this.recordingFlow?
+${i}小时${a%60}分钟	${i}h ${a%60}min
+%时提醒我	Remind me at %
+（ 支持悬浮球 ）	(Supports floating ball)
+（不限时间，任意畅玩）	(Unlimited time, play freely)
+（即开即用，按时付费）	(Instant use, pay by time)
+(均值)	(avg)
+（开通后即可使用会员音色）	(Member voices available after subscribing)
+（部分支持悬浮球）	(Partially supports floating ball)
+* 部分能力由AI提供，仅供参考	* Some features are AI-powered, for reference only
+，会员音色，点击开通	, member voice, click to subscribe
+，免费送一天加速	, get one free day of acceleration
+，去续费	, renew
+，已选择	, selected
+，并在“背景光控件”中将LegionLightingController设置为首选项。	, and set LegionLightingController as preferred in "Background light control".
+，延迟	, latency
+，您的会员剩余时长 	, your membership remaining time
+，您的会员将于 ${Kt(e.vip_time)} 到期	, your membership expires on ${Kt(e.vip_time)}
+，您的会员已于 ${Kt(e.vip_time)} 过期	, your membership expired on ${Kt(e.vip_time)}
+，有失败任务	, some tasks failed
+，查看硬件信息	, view hardware info
+，查看磁盘管理	, view disk management
+，点击查看排行榜	, click to view leaderboard
+，点击查看活动	, click to view event
+，点击查看详情	, click for details
+，点击购买	, click to buy
+，立即开通	, subscribe now
+，立即续费	, renew now
+，自定义模式	, custom mode
+，重启后生效	, takes effect after restart
+@了您	mentioned you
+[aria-label=设置菜单]	[aria-label=Settings menu]
+\n                        支持	Support
+\n                  AI性能调度，低延迟！\n                	AI performance scheduling, low latency!
+\n                  去设置	Go to settings
+\n                  启用\n                	Enable
+\n                  正在为	Preparing for
+\n                 应用\n                	Apply
+\n                修改\n                	Edit
+\n                恢复预设模式参数\n              	Restore preset mode parameters
+\n                恢复默认\n              	Restore defaults
+\n              1.此工具通过修改系统配置，在不影响鼠标灵敏度的情况下，关闭横纵辅助，减少鼠标响应时间，具体提升效果因人而异；	1. This tool modifies system settings to disable horizontal/vertical assist without affecting mouse sensitivity, reducing mouse response time. Results vary per person;
+\n              2.此工具无任何注入、宏，等外挂及违法行为；	2. This tool contains no injection, macros, cheats or illegal behavior;
+\n              3.推荐开启工具后前往训练场体验效果，若均不适合，可直接切换至【初始模式】，我们将还原电脑配置。\n            	3. After enabling, try it in a training ground. If it doesn't suit you, switch to [Initial Mode] and we will restore your PC settings.
+\n              常用主题\n              	Frequent themes
+\n              确认\n            	Confirm
+\n            AI性能模式\n            	AI Performance Mode
+\n            Logo灯\n            	Logo light
+\n            Power Button 亮度和键盘灯亮度联动\n            	Power Button brightness linked with keyboard light brightness
+\n            主板	Motherboard
+\n            声卡	Sound card
+\n            处理器	Processor
+\n            完成录音\n          	Finish recording
+\n            打开设置	Open settings
+\n            接口指示灯\n            	Port indicator light
+\n            显卡	Graphics card
+\n            显示器	Display
+\n            电池	Battery
+\n            重启后生效\n            	Takes effect after restart
+\n          Y Logo Mic 拾音\n          	Y Logo Mic pickup
+\n          按	Press
+\n          独显模式\n          	dGPU mode
+\n          集显模式\n          	iGPU mode
+\n        不推荐	Not recommended
+\n        光效总开关\n        	Lighting master switch
+\n        共	Total
+\n        加载中\n      	Loading
+\n        动态光效\n        	Dynamic lighting
+\n        动效编辑器\n        	Effect editor
+\n        去设置	Go to settings
+\n        因业务调整，我们已更换加速器服务供应商。	Due to business changes, we have switched accelerator service providers.
+\n        您可选择由雷神加速器提供的加速服务，将更加优质稳定。	You can choose the acceleration service provided by LeiGod Accelerator, which is better and more stable.
+\n        您已购买的时长权益可正常享受加速服务，待现有权益消耗完毕后，	Your purchased time can still be used normally; after it is used up,
+\n        感谢您对我们一直以来的支持与厚爱，我们将持续优化加速服务体验！	Thank you for your continued support. We will keep improving the acceleration experience!
+\n        接口指示灯\n        	Port indicator light
+\n        推荐	Recommended
+\n        敬请期待\n      	Coming soon
+\n        资源监控器\n      	Resource monitor
+\n        重新上传\n        	Re-upload
+\n      PD充电口\n      	PD charging port
+\n      保存监控记录\n    	Save monitoring record
+\n      光效在电脑播放音乐和声音时，跟随节奏和音量变化\n    	Lighting follows the rhythm and volume of music and sound played on the PC
+\n      光效总开关\n      	Lighting master switch
+\n      去变声\n    	Go to voice changer
+\n      去管理\n      	Manage
+\n      去设置\n    	Go to settings
+\n      恭喜你！支付成功！\n    	Congratulations! Payment successful!
+\n      提示\n    	Notice
+\n      方形电源口\n      	Square power port
+\n      检测到	Detected
+\n      正在下载小游戏环境组件...\n    	Downloading mini-game environment components...
+\n      正在配置小游戏环境...\n    	Configuring mini-game environment...
+\n      激活码购买\n      	Buy activation code
+\n      追加反馈\n    	Add feedback
+\n    猜你喜欢\n    	You may like
+\r\n            开始时间：	Start time:
+\r\n          为您提供 Legion Zone 功能，大事件提醒\r\n        	Provides Legion Zone features and major event reminders
+\r\n          启动Windows时，自动启动 Legion Zone，提供游戏保护\r\n        	Auto-start Legion Zone with Windows for game protection
+\r\n          开启右键游戏中心快捷方式\r\n        	Enable right-click Game Center shortcut
+\r\n          开启后将为您自动创建小游戏桌面快捷方式\r\n        	Automatically create desktop shortcuts for mini-games when enabled
+\r\n          当您预约的游戏上线后，自动下载并提示安装\r\n        	When a pre-registered game launches, auto-download and prompt to install
+\r\n          网络加速成功后可自动启动游戏\r\n        	Auto-launch game after network acceleration succeeds
+\r\n        Legion Zone 扫描到本地新增游戏时，提醒您进行优化设置\r\n      	Remind you to optimize settings when Legion Zone finds new local games
+\r\n        获取不常玩游戏提醒\r\n      	Get reminders for rarely played games
+\r\n        获取关注的游戏相关折扣、活动等动态提醒\t\t\r\n      	Get discount and event updates for followed games
+\r\n        获取内测申请通过的提醒\t\t\r\n      	Get reminders when beta applications are approved
+\r\n        获取活动上线提醒\r\n      	Get event launch reminders
+\r\n        获取游戏更新提醒\r\n      	Get game update reminders
+\r\n        获取点赞与回复提醒\t\t\r\n      	Get like and reply reminders
+\r\n        获取逗逗游戏伙伴相关提醒\t\t\r\n      	Get DouDou game companion reminders
+\r\n        获取邀请您发布游戏评测的提醒\r\n      	Get invitations to post game reviews
+\r\n        获取预约游戏上线的提醒\t\r\n      	Get launch reminders for pre-registered games
+\r\n      当前版本：	Current version:
+\r\n      激活码购买\r\n      	Buy activation code
+_快捷搜索	_Quick search
+_搜索结果	_Search results
+{a|风扇转速}	{a|Fan speed}
+{name}的数据是{value}	{name} value is {value}
+“我的游戏”	"My Games"
+“记牌器”为测试版功能，当前仅支持JJ斗地主中的斗地主、欢乐斗地主、闪电斗地主、赖子斗地主模式。此功能可能存在功能或性能上的不稳定问题，对您的游戏体验造成影响。您确认要打开吗？	"Card Counter" is a beta feature and currently only supports Dou Dizhu, Happy Dou Dizhu, Lightning Dou Dizhu and Laizi Dou Dizhu modes in JJ Dou Dizhu. It may be unstable and affect your gaming experience. Are you sure you want to enable it?
+《自动续费协议》	"Auto-Renewal Agreement"
+「${t.name}」已到期，已切换回原声	"${t.name}" has expired, switched back to original voice
+【照明】动效仅支持选择键盘灯，不支持选择散热灯和U型灯带！	[Lighting] effects only support the keyboard light, not cooling lights or the U-shaped light strip!
+0.00元/天	0.00 CNY/day
+0分钟	0 min
+1 月	Jan
+1. 在功能页开启「实时变声」开关，首次使用会自动下载变声模型	1. Turn on "Real-time Voice Change" on the feature page; the voice model downloads automatically on first use
+1.您需完成实名认证并年满18周岁才可使用游戏；	1. You must complete real-name verification and be 18+ to play games;
+1.该设备列表的连接请求将被拒绝	1. Connection requests from devices in this list will be rejected
+1.该设备列表需通过安全密码验证连接	1. Devices in this list must verify with a security password to connect
+10 月	Oct
+10个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 10 E-cores; higher value allows higher frequency
+10分钟	10 min
+10月	Oct
+11 月	Nov
+11个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 11 E-cores; higher value allows higher frequency
+11月	Nov
+12 月	Dec
+12个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 12 E-cores; higher value allows higher frequency
+12月	Dec
+13个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 13 E-cores; higher value allows higher frequency
+14个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 14 E-cores; higher value allows higher frequency
+15个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 15 E-cores; higher value allows higher frequency
+16个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 16 E-cores; higher value allows higher frequency
+1万次安装	10K installs
+1个性能核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 1 P-core; higher value allows higher frequency
+1个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 1 E-core; higher value allows higher frequency
+1分钟	1 min
+1月	Jan
+2 月	Feb
+2. 选择任意音色，免费音色可直接使用，会员音色需开通会员	2. Pick any voice; free voices work right away, member voices need a membership
+2.为了保障安全，安全密码不支持被查看	2. For security, the security password cannot be viewed
+2个性能核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 2 P-cores; higher value allows higher frequency
+2个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 2 E-cores; higher value allows higher frequency
+2月	Feb
+3 月	Mar
+3. 在游戏或语音软件的「麦克风 / 输入设备」里选择「LegionZone虚拟麦克风 (LZVirtualDevice)」，队友才能听到变声后的声音	3. In your game or voice app's "Microphone / Input device", select "LegionZone Virtual Mic (LZVirtualDevice)" so teammates hear the changed voice
+3.0 全新升级	3.0 All-new upgrade
+3个性能核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 3 P-cores; higher value allows higher frequency
+3个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 3 E-cores; higher value allows higher frequency
+3月	Mar
+4 月	Apr
+4. 注意：关闭「实时变声」后该设备不再输出声音，若要正常通话，请把游戏的麦克风改回真实麦克风	4. Note: after turning off "Real-time Voice Change" this device outputs no sound; for normal calls, switch the game mic back to your real microphone
+4个性能核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 4 P-cores; higher value allows higher frequency
+4个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 4 E-cores; higher value allows higher frequency
+4月	Apr
+5 月	May
+5个性能核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 5 P-cores; higher value allows higher frequency
+5个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 5 E-cores; higher value allows higher frequency
+5分钟	5 min
+5月	May
+6 月	Jun
+6个性能核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 6 P-cores; higher value allows higher frequency
+6个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 6 E-cores; higher value allows higher frequency
+6月	Jun
+7 月	Jul
+7个性能核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 7 P-cores; higher value allows higher frequency
+7个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 7 E-cores; higher value allows higher frequency
+7月	Jul
+8 月	Aug
+8-16位安全密码，需同时包含数字、大小写英文字母	8-16 character security password, must include digits, uppercase and lowercase letters
+8个性能核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 8 P-cores; higher value allows higher frequency
+8个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 8 E-cores; higher value allows higher frequency
+8月	Aug
+9 月	Sep
+9个能效核的最大倍频设置；数值越高，可达频率越高	Max multiplier for 9 E-cores; higher value allows higher frequency
+9月	Sep
+Adobe RGB适合图片浏览	Adobe RGB, good for viewing photos
+AI 脚步声增强	AI Footstep Enhancement
+AI 脚步声增强\n            	AI Footstep Enhancement
+AI 脚步声增强显示说明	AI Footstep Enhancement info
+AI 芯片\n        	AI Chip
+AI助手	AI Assistant
+AI变声	AI Voice Changer
+AI性能模式	AI Performance Mode
+AI游戏	AI Games
+AI游戏伙伴	AI Game Companion
+AI游戏伙伴工具	AI Game Companion Tools
+AI游戏助手升级	AI Game Assistant upgrade
+AI游戏变声	AI Game Voice Changer
+AI游戏变声VIP	AI Game Voice Changer VIP
+AI游戏变声VIP，${this.memberCopy}，去续费	AI Game Voice Changer VIP, ${this.memberCopy}, renew
+AI游戏变声VIP，${this.memberCopy}，立即续费	AI Game Voice Changer VIP, ${this.memberCopy}, renew now
+AI游戏变声VIP，立即开通	AI Game Voice Changer VIP, subscribe now
+AI游戏工具箱\n        	AI Game Toolbox
+AI脚步声增强	AI Footstep Enhancement
+AI脚步声增强设置	AI Footstep Enhancement settings
+AI记牌器	AI Card Counter
+AI识别玩家，并做出标记，帮您提升射击效率。	AI detects and marks players to help improve your shooting efficiency.
+Alt/Ctrl/Shift+自定义键	Alt/Ctrl/Shift + custom key
+AVX倍频偏移量；控制运行AVX指令集时的CPU频率	AVX ratio offset; controls CPU frequency when running AVX instructions
+A区	Zone A
+BIOS发行日期 	BIOS release date
+BIOS品牌  	BIOS vendor
+BIOS温度	BIOS temperature
+BIOS版本  	BIOS version
+BIOS设置	BIOS settings
+B区	Zone B
+CDK创单失败	CDK order creation failed
+CDK激活码分配失败	CDK activation code allocation failed
+CPU 风扇	CPU fan
+CPU⻛扇	CPU fan
+CPU传感器温度：	CPU sensor temperature:
+CPU功耗	CPU power
+CPU-功耗	CPU-Power
+CPU占用	CPU usage
+CPU占用 	CPU usage
+CPU-占用率	CPU-Usage
+CPU和GPU同时满载时CPU的功耗设定；CPU和GPU同时满载时，CPU的最大功耗设定值；数值越高，CPU性能越强，散热压力越大	CPU power when CPU and GPU are both at full load; max CPU power setting in that state. Higher = stronger CPU performance, more heat
+CPU和GPU同时满载时CPU的峰值功耗调节。数值越高，CPU的瞬时性能越高	CPU peak power when CPU and GPU are both at full load. Higher = higher burst CPU performance
+CPU和显卡的持续总功耗设置；CPU和GPU持续运行时，CPU和显卡的最大总功耗设定值；数值越高，整机性能越强，散热压力越大	Sustained total CPU+GPU power; max total power while both run continuously. Higher = stronger overall performance, more heat
+CPU和显卡的短时功耗设定值；CPU和GPU运行时，CPU和显卡瞬时内能达到的峰值总功耗；数值越高，整机性能越强，散热压力越大	Short-term CPU+GPU power; peak total power both can reach instantly. Higher = stronger overall performance, more heat
+CPU和显卡的短时功耗设定值；CPU和GPU运行时，CPU和显卡短时间内能达到的峰值总功耗；数值越高，整机性能越强，散热压力越大	Short-term CPU+GPU power; peak total power both can reach for a short time. Higher = stronger overall performance, more heat
+CPU均值数据	CPU average data
+CPU型号 	CPU model
+CPU温度	CPU temperature
+CPU-温度	CPU-Temperature
+CPU温度 	CPU temperature
+CPU温度：	CPU temperature:
+CPU温度墙设置核心在达到温度墙设置的温度时，会自动限制频率来控制温度；可通过此项来限制CPU的功耗	CPU temperature limit: cores throttle frequency when reaching this temperature; can be used to limit CPU power
+CPU的瞬时功耗调节；纯CPU负载下瞬时能达到的峰值功耗；数值越高，CPU的瞬时性能越强	CPU instant power (PL4); peak power reachable instantly under CPU-only load. Higher = stronger burst performance
+CPU的短时功耗调节；纯CPU负载下短时间内能达到的峰值功耗；数值越高，CPU的瞬时性能越强	CPU short-term power (PL2); peak power reachable briefly under CPU-only load. Higher = stronger burst performance
+CPU的长时功耗调节；纯CPU负载下持续运行时的最大功耗设定值；数值越高，CPU性能越强，散热压力越大	CPU long-term power (PL1); max sustained power under CPU-only load. Higher = stronger CPU performance, more heat
+CPU缓存电压偏移量；调整CPU缓存电压，会影响超频能力和超频稳定性	CPU cache voltage offset; affects overclocking headroom and stability
+CPU缓存频率；数值越大，缓存频率越高	CPU cache frequency; higher value = higher cache frequency
+CPU能效核缓存电压偏移量；调整CPU能效核缓存电压，会影响超频能力和超频稳定性	CPU E-core cache voltage offset; affects overclocking headroom and stability
+CPU自动超频	CPU auto overclock
+CPU超频	CPU overclock
+CPU频率	CPU frequency
+CPU-频率	CPU-Frequency
+CPU频率 	CPU frequency
+CPU风扇	CPU fan
+CPU风扇转速	CPU fan speed
+CPU-风扇转速	CPU-Fan speed
+CPU风扇转速 	CPU fan speed
+CPU风扇转速：	CPU fan speed:
+Ctrl+Shift已关闭	Ctrl+Shift disabled
+Ctrl+Shift已开启	Ctrl+Shift enabled
+Ctrl+Shift锁定	Ctrl+Shift lock
+Ctrl+Shift键切换	Ctrl+Shift switch
+C区	Zone C
+C盘剩余空间不足	Low free space on C: drive
+DGPU正在使用，DGPU不在使用时会自动拔掉	dGPU in use; it will be disconnected automatically when not in use
+DLL 修复	DLL Repair
+DLL修复	DLL Repair
+D区	Zone D
+EA游戏路径：EA Games\\	EA games path: EA Games\\
+epic游戏路径：Epic Games\\	Epic games path: Epic Games\\
+FN Profileid 热键：	FN Profileid hotkey:
+Fn+Q切换自定义模式	Fn+Q switches custom mode
+FPS均值	Average FPS
+FPS均值 	Average FPS
+FPS均值不能为空	Average FPS cannot be empty
+FPS拉满	Max FPS
+FRU部件号	FRU part number
+GPU 风扇	GPU fan
+GPU功耗	GPU power
+GPU-功耗	GPU-Power
+GPU占用	GPU usage
+GPU占用 	GPU usage
+GPU-占用率	GPU-Usage
+GPU均值数据	GPU average data
+GPU显存占用	GPU VRAM usage
+GPU-显存占用	GPU-VRAM usage
+GPU温度	GPU temperature
+GPU-温度	GPU-Temperature
+GPU温度 	GPU temperature
+GPU温度：	GPU temperature:
+GPU温度墙设置显卡在达到温度墙设置的温度时，会自动限制频率来控制温度；可通过此项来限制GPU的功耗	GPU temperature limit: GPU throttles frequency when reaching this temperature; can be used to limit GPU power
+GPU超频	GPU overclock
+GPU频率	GPU frequency
+GPU-频率	GPU-Frequency
+GPU频率 	GPU frequency
+GPU风扇转速	GPU fan speed
+GPU-风扇转速	GPU-Fan speed
+GPU风扇转速 	GPU fan speed
+GPU风扇转速：	GPU fan speed:
+Graphic 频率	Graphics frequency
+G-SYNC开启时此开关不生效	This switch has no effect when G-SYNC is on
+Hz，提高使用体验	Hz, better experience
+Hz，提高设备续航	Hz, longer battery life
+K线图	Candlestick chart
+Legion Zone 3.0 新手引导	Legion Zone 3.0 beginner guide
+Legion Zone 专属AI游戏变声	Legion Zone exclusive AI game voice changer
+Legion Zone 专属游戏加速器	Legion Zone exclusive game accelerator
+Legion 外设	Legion peripherals
+Legion社区	Legion community
+Lite 主导航	Lite main navigation
+LOGO灯	LOGO light
+LOGO灯\n        	LOGO light
+MAC地址	MAC address
+Memory 频率	Memory frequency
+ms，模式	ms, mode
+NN 登录	NN login
+nn社区	NN community
+NviDialogo调节失败，请稍后重试	Nvidia adjustment failed, please try again later
+OLED显示	OLED display
+Origin游戏路径：Origin Games\\	Origin games path: Origin Games\\
+OverDrive开关	OverDrive switch
+PC 玩手游搬到游戏中心	Mobile games on PC moved to Game Center
+PC玩手游	Mobile games on PC
+PD充电口接入电源后立即开机	Power on immediately when PD charging port is connected
+PPAB的CPU触发点，以此设定值为基础，开始触发CPU和GPU的动态功耗分配	PPAB CPU trigger point; dynamic CPU/GPU power allocation starts from this value
+PUBG商城	PUBG store
+PUBG工具	PUBG tools
+PUBG资源点位	PUBG loot spots
+PUBG迫击炮测距工具	PUBG mortar range tool
+QQ号	QQ number
+QQ号：	QQ number:
+Shift+Alt键	Shift+Alt
+Shift+Caps键	Shift+Caps
+Shift+Space键	Shift+Space
+Shift键	Shift
+Steam 数字标准版	Steam Digital Standard
+Steam 数字豪华版	Steam Digital Deluxe
+steam加速	Steam acceleration
+Steam标准版	Steam Standard
+Steam游戏路径：steam\\steamapps\\common\\	Steam games path: steam\\steamapps\\common\\
+Steam豪华版	Steam Deluxe
+Windows优化	Windows optimization
+Windows键	Windows key
+Windows键\n        	Windows key
+Windows键已关闭	Windows key disabled
+Windows键已开启	Windows key enabled
+Windows键锁定	Windows key lock
+Win键	Win key
+XML解析失败	XML parse failed
+XML解析失败或	XML parse failed or
+一月	Jan
+一般	Average
+一键优化	One-click optimize
+一键加速	One-click accelerate
+一键加速失败，请稍后重试！	One-click acceleration failed, please try again later!
+一键加速失败，请重试！	One-click acceleration failed, please retry!
+一键扫描修复	Scan & repair
+一键扫描并修复系统文件	Scan & repair system files
+一键防烧屏	One-click burn-in protection
+七月	Jul
+三月	Mar
+上一个	Previous
+上一张	Previous
+上一页	Previous page
+上一页游戏	Previous games
+上个月	Last month
+上传凭证已失效，请重试！	Upload credential expired, please retry!
+上传文件	Upload file
+上传权限未配置，请联系客服！	Upload permission not configured, please contact support!
+上传进度 	Upload progress
+上次启动时间	Last launched
+下一个	Next
+下一张	Next
+下一步	Next
+下一页	Next page
+下一页游戏	Next games
+下个月	Next month
+下次扣费时间	Next charge date
+下次扣费金额	Next charge amount
+下载中	Downloading
+下载任务列表	Download tasks
+下载失败，请检查下载路径	Download failed, please check download path
+下载失败，请重试	Download failed, please retry
+下载已暂停，点击继续	Download paused, click to resume
+下载异常	Download error
+下载成功	Download complete
+下载模型失败，请重试	Model download failed, please retry
+下载设置	Download settings
+下载设置\r\n      	Download settings
+下载路径	Download path
+下载路径设置	Download path settings
+不再提示	Don't show again
+不常玩游戏	Rarely played games
+不开启	Don't enable
+不推荐	Not recommended
+不推荐图标	Not recommended icon
+不支持的文件类型！	Unsupported file type!
+不改变电脑模式	Don't change PC mode
+不满意	Unsatisfied
+不调整亮度/音量	Don't adjust brightness/volume
+专属	Exclusive
+丢包率	Packet loss
+两次输入的密码不一致	Passwords do not match
+个任务	 tasks
+个搜索结果\n      	 search results
+中@了您	 mentioned you in
+中回复了您	 replied to you in
+中管理所有游戏	 manage all games in
+中赞了您	 liked you in
+为了帮助联想了解您使用Legion Zone时遇到的问题，帮助联想改善软件和服务的质量、性能和安全性，联想邀请您参加联想的用户体验改善计划。该计划使用信息是完全匿名的，联想不会收集您的姓名、地址或任何其他个人标识信息。该计划完全是自愿形式参与，如果您不希望参与该计划，在Legion Zone的选项中可以选择取消参与该计划。	To help Lenovo understand problems you encounter with Legion Zone and improve the quality, performance and security of its software and services, Lenovo invites you to join the User Experience Improvement Program. Information collected is fully anonymous; Lenovo does not collect your name, address or any other personal identifiers. Participation is voluntary; you can opt out anytime in Legion Zone options.
+为测试版功能，当前仅支持CS2窗口化及全屏窗口化模式，且需要游戏在野兽模式下运行。此功能可能存在功能或性能上的不稳定问题，对您的游戏体验造成影响。您确认要打开吗？	is a beta feature; currently only supports CS2 in windowed and borderless windowed modes, and the game must run in Beast Mode. It may be unstable and affect your gaming experience. Are you sure you want to enable it?
+主导航	Main navigation
+主机编号 : 	Host ID :
+主板	Motherboard
+主板品牌  	Motherboard vendor
+主板型号   	Motherboard model
+主硬盘	Primary drive
+主频  	Base clock
+主题	Theme
+主题切换失败，请稍后重试	Theme switch failed, please try again later
+主题河流图	Theme river chart
+九月	Sep
+二月	Feb
+二次元	Anime
+二维码	QR code
+互动消息	Interactions
+五月	May
+交替	Alternate
+产品Id不能为空	Product ID cannot be empty
+亮度	Brightness
+亮度/音量	Brightness/Volume
+亮度调节失败，请稍后重试	Brightness adjustment failed, please try again later
+亮度音量设置	Brightness & volume settings
+人在玩	 playing
+人已申请	 applied
+人已预约	 pre-registered
+人玩过	 played
+人预约	 pre-registered
+仅展示两侧	Sides only
+仅展示顶部	Top only
+仅支持扫描游戏	Only scanning games is supported
+仅联想设备可以使用！	Lenovo devices only!
+仅集显	iGPU only
+仅集显通电，极致续航	Only iGPU powered, maximum battery life
+今天	Today
+今日	Today
+今日暂无喜加一游戏	No free games today
+今日暂无活动	No events today
+今日暂无热点	No trending today
+从上到下	Top to bottom
+从下到上	Bottom to top
+从右到左	Right to left
+从左到右	Left to right
+从我的游戏移除	Remove from My Games
+付款金额 :	Amount paid :
+付款金额：	Amount paid:
+仪表盘图	Gauge chart
+价格	Price
+任务管理	Task manager
+任务管理（	Task manager (
+任务管理，	Task manager,
+休闲	Casual
+优化 Windows 性能	Optimize Windows performance
+优化中	Optimizing
+优化内存	Optimize memory
+优化内存开关	Memory optimization switch
+优化内存说明	Memory optimization info
+优化成功！	Optimization successful!
+优化模式	Optimization mode
+优化设置	Optimization settings
+优化设置已应用，重启游戏后生效	Optimization applied, takes effect after restarting the game
+优化鼠标粘滞感 增强控制力	Reduce mouse stickiness, better control
+优化鼠标粘滞感，提升滑动稳定性	Reduce mouse stickiness, smoother sliding
+会员	Membership
+会员套餐	Membership plans
+会员套餐：	Membership plan:
+会员已过期，续费恢复加速	Membership expired, renew to restore acceleration
+会员类型	Membership type
+传输模式	Transfer mode
+但服务端返回	but server returned
+位置	Position
+低	Low
+低负载时自动暂停风扇	Auto-stop fans at low load
+作者	Author
+你推荐这款游戏吗？	Do you recommend this game?
+你的联系方式	Your contact info
+你的默认麦克风是变声虚拟设备，请先在系统声音设置里改回真实麦克风	Your default mic is the voice changer virtual device; switch back to your real mic in system sound settings first
+使用全局配置	Use global config
+使用变声需在游戏的音频设置中选择虚拟麦克风作为输入设备	To use the voice changer, select the virtual mic as the input device in the game's audio settings
+使用提示	Tips
+使用教程	Tutorial
+侧边栏升级	Sidebar upgrade
+侧边栏升级，新增「最近在玩」，启动游戏更方便。3/5	Sidebar upgraded with "Recently played" for easier game launching. 3/5
+保存	Save
+保存为图片	Save as image
+保存失败，请稍后再试！	Save failed, please try again later!
+保存并应用成功！	Saved and applied!
+保存成功！	Saved!
+保存监控记录	Save monitoring record
+保持选择	Keep selection
+保留续费	Keep renewal
+修复	Repair
+修改	Edit
+修改加速器区服设置	Change accelerator region/server
+修改加速器设置	Change accelerator settings
+修改失败	Change failed
+修改安全密码	Change security password
+修改成功	Changed successfully
+修改设备名称	Rename device
+修改设备名称 	Rename device
+倍	x
+停止	Stop
+停止加速	Stop acceleration
+停止加速失败，请稍后重试	Failed to stop acceleration, please try again later
+停止加速失败，请稍后重试！	Failed to stop acceleration, please try again later!
+停止录音	Stop recording
+储存数据及电脑资料的核心设备	Core device that stores data and PC files
+儿童隐私政策	Children's privacy policy
+允许	Allow
+允许设备被远程控制	Allow device to be remotely controlled
+元	CNY
+元 	CNY
+元，点击充值	CNY, click to top up
+充值成功，快去体验吧	Top-up successful, go try it out
+充电模式	Charging mode
+充电模式\n        	Charging mode
+充电次数	Charge cycles
+光效。 	lighting.
+光效主题	Lighting theme
+光效开关	Lighting switch
+光效管理	Lighting management
+光谱	Spectrum
+光谱循环	Spectrum cycle
+免费试用	Free trial
+免费领取	Claim free
+免费领取加速器福利，即刻解锁流畅游戏体验!	Claim free accelerator perks and unlock a smooth gaming experience now!
+免费领取失败，请稍后重试！	Free claim failed, please try again later!
+免费领取新用户福利	Claim new user perks for free
+全图载具、密室等资源点位一目了然，落点搜物资快人一步	See vehicles, secret rooms and loot spots across the map; land and loot faster
+全境畅连	Connect everywhere
+全屏独占模式不支持唤起游戏伙伴，可切换至全屏模式唤起	Exclusive fullscreen can't open the game companion; switch to borderless fullscreen
+全核自适应电压频率标度曲线调节	All-core adaptive voltage/frequency curve adjustment
+全选	Select all
+全部	All
+全部展示	Show all
+八月	Aug
+六月	Jun
+共 {total} 条	{total} items total
+共 {total} 项	{total} items total
+关于	About
+关于\r\n        	About
+关注游戏	Followed games
+关注领专“想”福利	Follow to get perks
+关系图	Relationship graph
+关闭	Close
+关闭优惠券弹窗	Close coupon popup
+关闭公告	Close announcement
+关闭后不展示下方配置项	When off, settings below are hidden
+关闭后将无法享受自动续费功能，加速器会员权益可能过期哦！	When off, auto-renewal is disabled and your accelerator membership may expire!
+关闭后将无法通过右键菜单快速启动Legion Zone	When off, you can't quickly launch Legion Zone from the right-click menu
+关闭失败，请重试	Turn off failed, please retry
+关闭弹窗	Close popup
+关闭消息中心	Close message center
+关闭游戏变声	Turn off game voice changer
+关闭续费管理	Close renewal management
+关闭视频	Close video
+关闭资源监控器	Close resource monitor
+关闭超频	Turn off overclock
+其中，前{displayCnt}项是——	Of which, the first {displayCnt} items are:
+其他	Other
+其数据是——	Its data is:
+养成	Simulation
+内存	Memory
+内存占用	Memory usage
+内存-占用	Memory-Usage
+内存占用 	Memory usage
+内存占用(%)	Memory usage (%)
+内存占用：	Memory usage:
+内存占用数据	Memory usage data
+内存名称  	Memory name
+内存均值数据	Memory average data
+内存大小 	Memory size
+内存速率 	Memory speed
+内存频率	Memory frequency
+内存-频率	Memory-Frequency
+内存频率(MT/S)	Memory frequency (MT/s)
+内存频率：	Memory frequency:
+内容暂时无法加载	Content temporarily unavailable
+冒险	Adventure
+冻结时间失败，请稍后重试！	Failed to freeze time, please try again later!
+准备引擎失败，请重试	Engine preparation failed, please retry
+准心样式	Crosshair style
+准心颜色	Crosshair color
+准心颜色 	Crosshair color
+减少输入延迟，提高鼠标响应速度	Reduce input lag, faster mouse response
+出厂设计容量	Design capacity
+出错了，稍后再试！	Something went wrong, try again later!
+出错了，请稍后再试！	Something went wrong, please try again later!
+出错了，请稍后再试哦！	Something went wrong, please try again later!
+出错了，请稍后重试	Something went wrong, please try again later
+分享	Share
+分享成功	Shared
+分享时间: 	Share time:
+分区动效	Zone effects
+分辨率	Resolution
+分辨率信息错误，请重新选择	Resolution info error, please reselect
+分辨率修改失败	Resolution change failed
+分辨率设置	Resolution settings
+分钟	min
+分钟前	min ago
+切换为堆叠	Switch to stacked
+切换为平铺	Switch to tiled
+切换为折线图	Switch to line chart
+切换为智能显示模式	Switch to smart display mode
+切换为柱状图	Switch to bar chart
+切换为混合显示模式	Switch to hybrid display mode
+切换为独显模式	Switch to dGPU mode
+切换为集显模式	Switch to iGPU mode
+切换充电模式	Switch charging mode
+切换屏幕显示效果	Switch display effect
+切换屏幕显示效果\n          	Switch display effect
+切换屏幕显示色域	Switch display color gamut
+切换常用主题	Switch frequent theme
+切换性能模式	Switch performance mode
+切换性能模式时，电源模式对应进行切换，切换电源模式时性能模式不变	Switching performance mode also switches power mode; switching power mode doesn't change performance mode
+切换性能模式时，电源模式对应进行切换，切换电源模式时性能模式也会切换	Switching performance mode also switches power mode, and vice versa
+切换显卡工作模式	Switch GPU working mode
+切换显卡模式	Switch GPU mode
+切换显示模式	Switch display mode
+切换温度数据来源	Switch temperature data source
+切换色域	Switch color gamut
+列表	List
+列表 1	List 1
+列表 2	List 2
+刚刚	Just now
+创建任务栏和桌面快捷方式，便捷管理设备和游戏，是否创建？	Create taskbar and desktop shortcuts to manage devices and games easily?
+创建任务栏快捷方式，便捷管理设备和游戏，可随时取消	Create a taskbar shortcut to manage devices and games easily; can be removed anytime
+创建任务栏快捷方式，便捷管理设备和游戏，是否创建？	Create a taskbar shortcut to manage devices and games easily?
+创建桌面快捷方式，便捷管理设备和游戏，是否创建？	Create a desktop shortcut to manage devices and games easily?
+创建自定义模式	Create custom mode
+初始化失败，请卸载旧版本驱动	Initialization failed, please uninstall the old driver
+删除	Delete
+删除主题	Delete theme
+删除主题 	Delete theme
+删除失败	Delete failed
+删除客户端	Delete client
+删除客户端\n      	Delete client
+删除成功	Deleted
+删除文件	Delete file
+删除此远控记录	Delete this remote control record
+删除记录 	Delete record
+删除设备 	Delete device
+删除远控记录 	Delete remote control record
+到期	Expires
+刷新	Refresh
+刷新激活码购买页面	Refresh activation code purchase page
+刷新频率 	Refresh rate
+前⻛扇	Front fan
+前一年	Previous year
+前往	Go
+前往官网	Go to official site
+前往查看	View
+前置风扇	Front fan
+前面板风扇	Front panel fan
+剧情丰富	Story-rich
+剩余	Remaining
+剩余${a}小时${o}分	${a}h ${o}min left
+剩余${o}分${n}秒	${o}min ${n}s left
+剩余百分比	Remaining percentage
+功耗	Power
+功耗(W)	Power (W)
+功耗：	Power:
+功耗不能为空	Power cannot be empty
+功能	Features
+功能异常，请退出Legion Zone重新进入	Feature error, please exit and reopen Legion Zone
+功能异常，请退出LegionZone重新进入	Feature error, please exit and reopen Legion Zone
+功能说明	Feature description
+功能说明：\n1.按下快捷键后，游戏内出现点位标识；\n2.点位标识仅在地图默认大小时有效，缩放地图后无效；\n3.出现资源点位图后，再次按下快捷键或 esc 可隐藏。	How it works:\n1. Press the hotkey to show spot markers in game;\n2. Markers only work at default map size, not when zoomed;\n3. Press the hotkey again or Esc to hide the loot map.
+加入官方QQ群：373401826 更快解决您的问题！	Join the official QQ group: 373401826 for faster help!
+加载中	Loading
+加载中 ...	Loading ...
+加载中...	Loading...
+加载中…	Loading…
+加载失败	Load failed
+加载失败，请重试	Load failed, please retry
+加速	Accelerate
+加速中	Accelerating
+加速启动	Start acceleration
+加速启动中	Starting acceleration
+加速器	Accelerator
+加速器会员专享	Accelerator members only
+加速器订单	Accelerator orders
+加速器设置	Accelerator settings
+加速失败（未区分详细类型）	Acceleration failed (unspecified)
+加速开启！	Acceleration on!
+加速更多游戏	Accelerate more games
+加速配置说明	Acceleration config info
+动作冒险	Action adventure
+动作类ROGUE	Action roguelike
+动态广场	Activity feed
+动效	Effects
+动效编辑器	Effect editor
+努力扫描中，再等一下就好	Scanning, almost done
+勾选左侧条款后	After checking the terms on the left
+包月	Monthly
+包月套餐	Monthly plan
+区域缩放	Area zoom
+区域缩放还原	Reset area zoom
+区服	Region/server
+区服列表	Server list
+十一月	Nov
+十二月	Dec
+十月	Oct
+卓越性能	Ultimate performance
+单人	Single player
+单向	One-way
+南海诸岛	South China Sea Islands
+占用	Usage
+占用：	Usage:
+占用不能为空	Usage cannot be empty
+占用率(%)	Usage (%)
+占用空间：	Space used:
+卡片封面	Card cover
+卡牌	Card game
+即将开始	Starting soon
+卸载	Uninstall
+卸载后将释放 	Uninstalling will free
+卸载失败	Uninstall failed
+卸载失败，请稍后重试	Uninstall failed, please try again later
+卸载程序启动失败	Failed to start uninstaller
+卸载程序已被删除，请手动清理	Uninstaller has been deleted, please clean up manually
+卸载超时，请重试	Uninstall timed out, please retry
+厂商	Manufacturer
+厂商 	Manufacturer
+历史	History
+原价 	Original price
+原声	Original voice
+去AI游戏助手设置	Go to AI Game Assistant settings
+去Windows动态光效设置	Go to Windows Dynamic Lighting settings
+去优化	Optimize
+去使用	Use
+去变声	Go to voice changer
+去清理	Clean up
+去管理	Manage
+去管理存储空间	Manage storage
+去设置	Go to settings
+去设置 AI 游戏伙伴	Set up AI Game Companion
+去设置AI游戏助手	Set up AI Game Assistant
+去领取	Claim
+参与用户体验改进计划	Join the User Experience Improvement Program
+参加	Join
+参数有误，请稍后重试	Invalid parameters, please try again later
+双向	Two-way
+反选	Invert selection
+反馈	Feedback
+反馈类型	Feedback type
+发布	Publish
+发现新版本	New version available
+发起连接	Connect
+发送反馈	Send feedback
+发送成功	Sent
+取 消	Cancel
+取消	Cancel
+取消下载 	Cancel download
+取消后将不会收到游戏的上线及活动提醒	After canceling you won't get launch and event reminders for this game
+取消提醒	Cancel reminder
+取消点赞	Unlike
+变声器	Voice changer
+变声器，已使用全局配置，暂不支持游戏自定义	Voice changer uses global config; per-game settings not supported yet
+变声器会员订单	Voice changer membership orders
+变声器设置	Voice changer settings
+变声失败，请重试	Voice change failed, please retry
+变声已中断，现在对方听到的是你的原声	Voice change interrupted; others now hear your original voice
+变声已停止：请在「Windows 设置 → 隐私和安全性 → 麦克风」里允许桌面应用访问麦克风	Voice change stopped: allow desktop apps to access the microphone in "Windows Settings → Privacy & security → Microphone"
+变声已停止：麦克风或耳机已断开，请检查设备后重新开启	Voice change stopped: mic or headset disconnected; check the device and turn it on again
+变声开启失败，请重试	Failed to start voice changer, please retry
+变声引擎状态异常，请重启 LegionZone 后重试	Voice engine error, please restart LegionZone and retry
+变声引擎状态异常，请重试；仍失败请重启 LegionZone	Voice engine error, please retry; if it still fails, restart LegionZone
+变声引擎连接已失效，请重试；仍失败请重启 LegionZone	Voice engine connection lost, please retry; if it still fails, restart LegionZone
+变声操作超时，请稍后重试	Voice change timed out, please try again later
+变声服务仍不可用，请重启 LegionZone 后重试	Voice service still unavailable, please restart LegionZone and retry
+变声服务启动超时，请重启 LegionZone 后重试	Voice service startup timed out, please restart LegionZone and retry
+变声服务异常，本次语音可能未变声	Voice service error; this audio may not be changed
+变声服务暂时不可用，请稍后重试	Voice service temporarily unavailable, please try again later
+变声服务未能启动，请重启 LegionZone 后重试	Voice service failed to start, please restart LegionZone and retry
+变声服务正在启动，请稍候…	Voice service starting, please wait…
+变声服务通信失败，请重启 LegionZone 后重试	Voice service communication failed, please restart LegionZone and retry
+变声模型下载中	Downloading voice model
+变声模型约 ${e}，同时需要安装变声驱动	Voice model is about ${e}; the voice changer driver must also be installed
+变声模型还没下载，请到变声页面点击「确认下载」（失败的话先退出游戏再试）	Voice model not downloaded yet; click "Confirm download" on the voice changer page (if it fails, exit the game first)
+变声结果异常，请重试	Voice change result error, please retry
+变声超时，请重试	Voice change timed out, please retry
+变声音频设备未就绪，请重装或修复 LegionZone	Voice audio device not ready, please reinstall or repair LegionZone
+只使用独立显卡	dGPU only
+只使用独立显卡，性能更强	dGPU only, stronger performance
+只有打开游戏并开启游戏内容监控才能显示	Only shown when a game is open and in-game monitoring is on
+可使用Fn+Space快捷键切换主题	Use Fn+Space to switch themes
+可升级至最新版本	Can upgrade to the latest version
+台湾	Taiwan
+史低	Lowest price ever
+右键另存为图片	Right-click to save as image
+右键菜单	Right-click menu
+合计	Total
+同意并继续	Agree and continue
+同时按住	Hold together
+同时按住 Alt/Ctrl/Shift+自定义键 修改	Hold Alt/Ctrl/Shift + custom key to change
+名称  	Name
+后⻛扇	Rear fan
+后一年	Next year
+后失效	until expiry
+后部风扇	Rear fan
+后风扇	Rear fan
+向右旋转	Rotate right
+向左旋转	Rotate left
+启动	Launch
+启动中...	Launching...
+启动样式选择	Launch style
+启动游戏时，自动优化系统服务，提升游戏流畅度	Auto-optimize system services when launching games for smoother gameplay
+启动游戏时，自动切换到对应的性能模式	Auto-switch to the matching performance mode when launching games
+启动游戏时，自动屏蔽触摸板、windows等易误触按键	Auto-block touchpad, Windows key and other easily mis-pressed keys when launching games
+启动游戏时，自动开启Over Drive，降低屏幕响应时长，提高游戏体验	Auto-enable Over Drive when launching games to reduce screen response time
+启动游戏时，自动调整声音和屏幕亮度	Auto-adjust volume and screen brightness when launching games
+启动设置	Startup settings
+启用AI游戏助手	Enable AI Game Assistant
+启用PUBG资源点位	Enable PUBG loot spots
+启用自动更新	Enable auto-update
+启用迫击炮测距工具	Enable mortar range tool
+周	Week
+周一至周日 8:30-18:00	Mon–Sun 8:30-18:00
+呼吸	Breathing
+品牌  	Brand
+商品	Product
+商品名称	Product name
+商城	Store
+喜加一游戏，实时热点，福利活动全盘掌握	Free games, trending news and events all in one place
+四月	Apr
+回合制	Turn-based
+回复了您	replied to you
+回首页	Back to Home
+固件版本	Firmware version
+国家认证中心校验实名信息中，请耐心等待	Verifying real-name info with the national certification center, please wait
+国家认证中心系统繁忙，请稍后再试！	National certification center is busy, please try again later!
+图标	Icon
+图片	Image
+图片仅供参考	Image for reference only
+图片大小不能超过1MB	Image size cannot exceed 1MB
+图片格式异常	Invalid image format
+图片格式异常，无法加载	Invalid image format, cannot load
+图片过大	Image too large
+图表类型是{seriesType}，表示{seriesName}。	Chart type is {seriesType}, showing {seriesName}.
+图表类型是{seriesType}。	Chart type is {seriesType}.
+圈选	Lasso select
+在均衡及野兽模式下启动游戏时，结合AI芯片智能调节设备功耗，提高游戏FPS	When launching games in Balanced or Beast mode, the AI chip smartly adjusts device power to raise FPS
+在均衡及野兽模式下启动游戏时，自动调节CPU、GPU功耗配比，提高游戏FPS	When launching games in Balanced or Beast mode, auto-adjust CPU/GPU power split to raise FPS
+在屏幕中间显示准星	Show crosshair in screen center
+在屏幕右下角通过迷你窗口显示优化过程	Show optimization progress in a mini window at bottom-right
+在我的设备上使用动态光效	Use Dynamic Lighting on my device
+在斗地主游戏中帮助您自动记录剩余牌数及对手出牌记录。	Automatically tracks remaining cards and opponents' plays in Dou Dizhu.
+在海克斯大乱斗模式中，自动推荐最优的海克斯符文	Auto-recommends the best Hextech augments in ARAM Mayhem mode
+在线专家	Online expert
+地图	Map
+地图点位	Map spots
+地图资源点位	Map loot spots
+均衡	Balanced
+均衡模式	Balanced mode
+均衡模式电源计划	Balanced mode power plan
+均衡模式的性能仪表盘与存储空间管理	Balanced mode performance dashboard and storage management
+基本	Basic
+填写问卷并申请	Fill in survey and apply
+增强前	Before
+增强后	After
+增强画面暗部细节	Enhance dark area details
+声卡	Sound card
+声卡名称 	Sound card name
+声卡版本 	Sound card version
+声卡硬件ID 	Sound card hardware ID
+声卡驱动安装失败，请检查后重试；若仍失败请重新安装 LegionZone	Sound card driver install failed, please check and retry; if it still fails, reinstall LegionZone
+声音方向显示	Sound direction display
+声音方向显示初始化超时，请重试	Sound direction display init timed out, please retry
+声音方向显示设置	Sound direction display settings
+声音方向显示说明	Sound direction display info
+处理器	Processor
+复制主机编号	Copy host ID
+复制成功	Copied
+复制激活码	Copy activation code
+复制订单号	Copy order number
+外设	Peripherals
+外设控制程序启动失败，请重启托盘后再试...	Peripheral control program failed to start, please restart the tray and try again...
+外设管理	Peripheral management
+外链接	External link
+外频   	Bus clock
+多人游戏	Multiplayer
+多次请求会被锁定，需要10分钟后再尝试	Too many requests will be locked; try again after 10 minutes
+大小	Size
+大逃杀	Battle royale
+天	days
+天前	days ago
+天津	Tianjin
+套餐：	Plan:
+套餐类型	Plan type
+好 的	OK
+好的，关闭提示	OK, close tip
+好的，您可以在“光效管理”中调整光效模式。	OK, you can adjust the lighting mode in "Lighting management".
+如何在游戏中使用变声	How to use the voice changer in games
+如需帮助，	For help,
+存储空间	Storage
+存储管理&DLL修复订单	Storage management & DLL repair orders
+它由{seriesCount}个图表系列组成。	It consists of {seriesCount} chart series.
+安全密码	Security password
+安全密码设备	Security password devices
+安全密码连接设备	Devices connected via security password
+安全注意事项	Safety notes
+安全设置	Security settings
+安装	Install
+安装中	Installing
+安装中...	Installing...
+安装位置	Install location
+安装失败	Install failed
+安装完成	Install complete
+安装游戏	Install game
+安静	Quiet
+安静模式	Quiet mode
+安静模式为最佳能效，均衡模式为平衡，野兽模式为最佳性能	Quiet mode = best efficiency, Balanced mode = balance, Beast mode = best performance
+安静模式电源计划	Quiet mode power plan
+完美世界竞技平台	Perfect World esports platform
+宏键	Macro keys
+官方推荐	Officially recommended
+官方标签	Official tags
+实名信息不匹配，请重新输入	Real-name info doesn't match, please re-enter
+实名认证	Real-name verification
+实名认证成功	Real-name verification successful
+实时变声	Real-time voice change
+实时换声体验	Real-time voice change experience
+实时算出炮击距离，助你精确命中目标	Calculates mortar distance in real time to help you hit targets precisely
+实用工具	Utilities
+审核不通过	Review failed
+审核中...	Under review...
+客户端	Client
+客户端列表	Client list
+容量大小	Capacity
+寄存器温度	Register temperature
+密码必须包含大写字母	Password must contain an uppercase letter
+密码必须包含小写字母	Password must contain a lowercase letter
+密码必须包含数字	Password must contain a digit
+密码设置失败	Password setup failed
+密码设置成功	Password set
+密码长度必须为8-16位	Password must be 8-16 characters
+对比度增强	Contrast enhancement
+对话	Dialogue
+射击	Shooter
+射击预警	Shot warning
+射击预警\n        	Shot warning
+射击预警设置失败	Shot warning setup failed
+将下载的软件保存在以下目录：	Save downloaded software to this folder:
+将于${qe(this.accountInfo.vip_time)}到期	Expires on ${qe(this.accountInfo.vip_time)}
+将支持“快装”(一键静默安装) 的软件默认安装到以下目录：	Install software that supports "Quick Install" (one-click silent install) to this folder by default:
+尊敬的Legion Zone用户，您好！	Dear Legion Zone user,
+尊敬的用户，	Dear user,
+小时	h
+小时前	h ago
+小时榜	Hourly ranking
+小游戏设置	Mini-game settings
+小游戏运行环境加载异常，请重试	Mini-game runtime failed to load, please retry
+局域网	LAN
+屏光同步	Screen-light sync
+屏光同步主题	Screen-light sync theme
+屏光同步视频加载中，请稍候...\n  	Loading screen-light sync video, please wait...
+屏光同步预览	Screen-light sync preview
+屏幕右上角	Top-right of screen
+屏幕响应3ms，体验好	3ms screen response, better experience
+屏幕响应5ms，更省电	5ms screen response, saves power
+屏幕左上角	Top-left of screen
+屏幕设置	Screen settings
+展开	Expand
+展开侧边栏	Expand sidebar
+展开区服列表	Expand server list
+展开客户端列表	Expand client list
+展开导航	Expand navigation
+展开更多语音社区	Show more voice communities
+展开活动详情	Expand event details
+展开详情	Expand details
+工作模式	Working mode
+工具初始化失败	Tool initialization failed
+工具设置	Tool settings
+已于${qe(this.accountInfo.vip_time)}到期	Expired on ${qe(this.accountInfo.vip_time)}
+已优化到最佳	Already optimal
+已使用全局配置	Using global config
+已使用量	Used
+已切换	Switched
+已发送（	Sent (
+已取消活动提醒	Event reminder canceled
+已同意	Agreed
+已安装的游戏数量	Installed games
+已完成	Completed
+已开启	On
+已成功保存截图!	Screenshot saved!
+已成功应用到所有游戏	Applied to all games
+已支付	Paid
+已收藏	Favorited
+已最新	Up to date
+已有弹窗打开	A popup is already open
+已添加	Added
+已玩	Played
+已玩 \n              	Played
+已用	Used
+已用小时数量	Hours used
+已申请	Applied
+已申请测试	Applied for testing
+已结束	Ended
+已赞	Liked
+已过期	Expired
+已还原优化设置，重启游戏后生效	Optimization settings restored, takes effect after restarting the game
+已连接	Connected
+已选 {checked}/{total} 项	Selected {checked}/{total}
+已配置：${this.objInfo.lxName||	Configured: ${this.objInfo.lxName||
+已预约	Pre-registered
+常亮	Always on
+常见问题	FAQ
+常规	General
+常规充电模式	Normal charging mode
+常规充电模式电池更健康	Normal charging mode, healthier battery
+平台	Platform
+平台游戏看这里哦	Platform games are here
+平台游戏路径：	Platform games path:
+平均值	Average
+平行坐标图	Parallel coordinates chart
+年	Year
+幻夜彩虹	Night rainbow
+广东	Guangdong
+广告	Ad
+序列号	Serial number
+序列号   	Serial number
+应用	Apply
+应用中	Applying
+应用到所有游戏	Apply to all games
+应用基础设置	Apply basic settings
+应用失败，请稍后重试	Apply failed, please try again later
+应用成功！	Applied!
+应用超能模式	Apply Super mode
+应用配置	Apply config
+应用默认自定义模式	Apply default custom mode
+底部风扇	Bottom fan
+延迟	Latency
+延迟 ：	Latency :
+开启	On
+开启/关闭麦克风	Mic on/off
+开启“动态光效”，以自定义灯光效果	Turn on "Dynamic Lighting" to customize light effects
+开启AI游戏助手	Turn on AI Game Assistant
+开启CPU超频	Turn on CPU overclock
+开启前	Before enabling
+开启功能后进行优化设置	Configure optimization after enabling the feature
+开启后	After enabling
+开启后，设备需要一点时间进行学习调整，以达到最佳表现，初期可能会有轻微性能波动。	After enabling, the device needs some time to learn and tune for best results; minor performance fluctuations may occur at first.
+开启后启动游戏时开启CPU OC与GPU OC	When on, CPU OC and GPU OC are enabled when launching games
+开启后启动游戏时自动进行内存压缩策略	When on, memory compression runs automatically when launching games
+开启后通过windows动态光效控制	When on, controlled by Windows Dynamic Lighting
+开启失败，请检查麦克风及变声驱动后重试	Failed to enable, please check mic and voice changer driver and retry
+开启失败，请重试	Failed to enable, please retry
+开启工具后请确保游戏内显示模式设置为无边框窗口；在游戏中需要放大小地图才能正常测距。	Make sure the game's display mode is borderless window; zoom in the minimap in game for ranging to work.
+开启成功，启动游戏后生效	Enabled, takes effect after launching a game
+开启测距	Start ranging
+开启自动启动	Enable auto-start
+开启超时，请重试	Enable timed out, please retry
+开始下载	Start download
+开始安装	Start install
+开始录音	Start recording
+开始探索	Start exploring
+开始日期	Start date
+开始时间	Start time
+开放世界	Open world
+开源组件许可	Open source licenses
+引导	Guide
+引擎尚未找到该音色，请稍后重试	Engine hasn't found this voice yet, please try again later
+弹窗出现	Popup shown
+弹窗加载失败	Popup failed to load
+强化脚步声细节,助你先人一步洞察战场动态	Enhances footstep details to help you read the battlefield first
+强化脚步声细节，助你先人一步洞察战场动态	Enhances footstep details to help you read the battlefield first
+当前profile:	Current profile:
+当前仅支持“JJ斗地主”中的斗地主、欢乐斗地主、闪电斗地主、赖子斗地主模式。	Currently only supports Dou Dizhu, Happy, Lightning and Laizi modes in "JJ Dou Dizhu".
+当前仅支持CS2窗口化及全屏窗口化模式。为保证性能表现，请在野兽模式下运行游戏。	Currently only supports CS2 in windowed and borderless windowed modes. For best performance, run the game in Beast mode.
+当前内存的内存频率   	Current memory frequency
+当前分辨率  	Current resolution
+当前容量	Current capacity
+当前已支持 	Currently supports
+当前插槽最大支持容量	Max capacity supported by this slot
+当前暂无下载任务	No download tasks
+当前模式已经应用！	This mode is already applied!
+当前没有生效中的自动续费服务	No active auto-renewal service
+当前灯效	Current lighting effect
+当前版本：	Current version:
+当前生效的自动续费服务	Active auto-renewal services
+当前设置	Current settings
+当前音色：	Current voice:
+当前音色已不可用，已切换回原声	Current voice is unavailable, switched back to original voice
+当前音色已到期，已切换回原声	Current voice has expired, switched back to original voice
+当前预设	Current preset
+当前麦克风的音频格式不被支持，请换一个录音设备后重试	This mic's audio format isn't supported, please use another recording device and retry
+当前麦克风采样率不受支持，请在系统声音设置里改为 48000 Hz	This mic's sample rate isn't supported; set it to 48000 Hz in system sound settings
+当日暂无热点	No trending today
+当独立显卡不再工作时，电池模式下自动开启IGPU模式，连接电源后自动关闭	When the dGPU is not working, auto-enable iGPU mode on battery; auto-disable when plugged in
+录一段话，听听变声后的效果	Record a clip to hear the changed voice
+录音试听	Record & preview
+彩虹	Rainbow
+彩虹波	Rainbow wave
+彩虹波浪	Rainbow wave
+彩虹流星	Rainbow meteor
+影院	Cinema
+待公布	TBA
+待安装	To install
+待更新	To update
+待连接，请使用移动端 LegionZone 扫描二维码连接当前电脑	Waiting to connect; scan the QR code with LegionZone mobile to connect this PC
+很抱歉没有找到您安装的游戏，	Sorry, we couldn't find any installed games,
+很抱歉给您不好的体验！	Sorry for the bad experience!
+快	Fast
+快充	Fast charge
+快充提升充电速度约30%	Fast charge boosts charging speed by about 30%
+快捷键设置\r\n        	Hotkey settings
+快装	Quick Install
+快装路径	Quick Install path
+快装路径设置	Quick Install path settings
+快速呼吸	Fast breathing
+快速调整BIOS选项	Quickly adjust BIOS options
+忽略本次提醒	Ignore this time
+性能仪表盘更炫、更带感	Cooler, more dynamic performance dashboard
+性能优先	Performance first
+性能优化	Performance optimization
+性能优化建议	Performance tips
+性能体验	Performance experience
+性能卡顿	Performance stutter
+性能模式	Performance mode
+性能模式联动电源模式	Link performance mode with power mode
+性能模式联动电源模式\n          	Link performance mode with power mode
+性能模式设置	Performance mode settings
+性能状态	Performance status
+性能监控	Performance monitor
+性能监控\n            	Performance monitor
+性能监控设置	Performance monitor settings
+总计${i}小时	${i}h total
+总计${s}小时	${s}h total
+恢复时间失败，请稍后重试	Failed to resume time, please try again later
+恢复默认	Restore defaults
+恢复默认下载目录	Restore default download folder
+恢复默认快装目录	Restore default Quick Install folder
+恢复默认目录	Restore default folder
+恢复默认背景	Restore default background
+恭喜您	Congratulations
+恭喜您！领取成功！	Congratulations! Claimed successfully!
+您即将离开Legion Zone，前往第三方网站，请注意账号和财产安全	You're leaving Legion Zone for a third-party site; keep your account and money safe
+您可以在	You can in
+您可以把不满意的地方写出来，我们会认真对待并改善	Tell us what you're unhappy with and we'll take it seriously and improve
+您可以选择一个辅助瞄准装置显示在屏幕正中央，帮您更好的瞄准操作	Pick an aiming aid to show in the center of the screen to help you aim
+您已玩	You've played
+您已经分享过了哦！	You've already shared!
+您已经开启网游加速器会员权益，是否冻结时间并退出账号？	You have accelerator membership active; freeze time and sign out?
+您有任何想说的，都可以告诉我们	Tell us anything you'd like to say
+您有游戏正在加速，是否停止加速	A game is being accelerated; stop acceleration?
+您有游戏正在加速，是否停止加速并冻结时间！	A game is being accelerated; stop acceleration and freeze time?
+您有游戏正在加速，是否停止该游戏的加速并退出登录？	A game is being accelerated; stop its acceleration and sign out?
+您的会员剩余时长	Your membership remaining time
+您的会员剩余时长 	Your membership remaining time
+您的会员将于 ${mt(e.vip_time)} 到期	Your membership expires on ${mt(e.vip_time)}
+您的会员已于 ${mt(e.vip_time)} 过期	Your membership expired on ${mt(e.vip_time)}
+您的反馈帮助我们做得更好！	Your feedback helps us do better!
+您的感受非常重要，请展开描述	Your experience matters, please describe it
+您的灯效未保存，是否保存当前灯效？	Your lighting effect isn't saved; save the current effect?
+您的灯效未保存，确定要离开吗？	Your lighting effect isn't saved; are you sure you want to leave?
+您的看法对游戏和其他玩家很重要，您会向其他玩家推荐这款游戏吗？	Your opinion matters to the game and other players. Would you recommend this game?
+您的网络已断开	Your network is disconnected
+您的网络已断开，可以使用以下方式获取帮助～	Your network is disconnected; you can get help in these ways~
+您的网络飘到了外太空	Your network drifted into outer space
+您的网络飘到了外太空，请尝试	Your network drifted into outer space, please try
+您的设备光效正在被“Windows动态光效”控制	Your device lighting is controlled by "Windows Dynamic Lighting"
+您的评测对游戏很重要，无意义的谩骂可能会被删除	Your review matters; meaningless abuse may be deleted
+您还不是网游加速器会员，充值VIP即可提速50%!	You're not an accelerator member yet; get VIP for 50% faster speed!
+您还没有接入Legion外设，连接后即可自动识别并管理	No Legion peripherals connected; they'll be detected and managed automatically once connected
+感谢您一直的信赖与支持！因业务调整，您所购买的加速器服务将于2025年6月1日终止运营。为保障您的权益，请您点击下方按钮，尽快申请退款。新的加速器服务由雷神提供，完成退款后即可体验更高质量的加速服务！	Thank you for your trust and support! Due to business changes, the accelerator service you purchased will end on June 1, 2025. To protect your rights, please click below to request a refund soon. The new accelerator service is provided by LeiGod; after the refund you can enjoy a better service!
+感谢支持，您希望提升的方面是？	Thanks for your support. What would you like us to improve?
+感谢认可，您最满意的地方是？	Thanks! What did you like most?
+慢	Slow
+慢速呼吸	Slow breathing
+成功	Success
+我们重视您的隐私保护，并深知个人信息对您的重要性，我们将通过本政策向您说明产品将会如何收集、使用和存储您的个人信息、我们会如何保护您的个人信息以及您享有何种权利。请您在使用产品前，仔细阅读并了解本政策。重点内容希望您特别关注，一旦您开始使用本产品，即表示您同意我们按照本政策处理您的相关信息。	We value your privacy and understand how important personal information is to you. This policy explains how the product collects, uses and stores your personal information, how we protect it, and your rights. Please read and understand this policy carefully before using the product, paying special attention to key content. By using this product, you agree that we process your information according to this policy.
+我最常玩的游戏	My most played games
+我的	Me
+我的主题	My themes
+我的主题库	My theme library
+我的分享	My shares
+我的外设	My peripherals
+我的战绩	My stats
+我的收藏	My favorites
+我的游戏	My Games
+我的游戏总时长	My total play time
+我的游戏数据	My game data
+我的监控记录\n        	My monitoring records
+我的社区动态	My community activity
+我的自定义模式	My custom modes
+我的自定义模式\r\n  	My custom modes
+我的设备	My Devices
+我的评测	My reviews
+我的预约	My pre-registrations
+我知道了	Got it
+我要反馈\r\n        	Send feedback
+战争	War
+战绩	Stats
+战绩授权	Stats authorization
+战绩查询	Stats lookup
+战网	Battle.net
+战队社区	Team community
+截图保存发生错误!	Error saving screenshot!
+所有游戏都将按照以下设置进行优化 	All games will be optimized with these settings
+所有游戏都已使用全局配置	All games use the global config
+所选目录磁盘空间不足，请重新选择	Not enough disk space in the selected folder, please choose another
+所需空间	Space required
+手动输入	Manual input
+手机号	Phone number
+手机号：	Phone number:
+手机号不能为空	Phone number cannot be empty
+手机号格式错误	Invalid phone number format
+手机号输入错误	Wrong phone number
+手柄气泡	Controller bubble
+打开	Open
+打开 	Open
+打开AI变声	Open AI voice changer
+打开AI游戏伙伴工具	Open AI Game Companion tools
+打开BIOS设置	Open BIOS settings
+打开DLL修复设置	Open DLL Repair settings
+打开OverDrive	Turn on OverDrive
+打开Windows优化设置	Open Windows optimization settings
+打开一键防烧屏设置	Open burn-in protection settings
+打开下载目录	Open download folder
+打开内存优化	Turn on memory optimization
+打开安装目录	Open install folder
+打开宏键设置	Open macro key settings
+打开快装目录	Open Quick Install folder
+打开性能优化设置	Open performance optimization settings
+打开显卡模式设置	Open GPU mode settings
+打开瞄准设置	Open aiming settings
+打开空间管理设置	Open storage management settings
+打开系统服务优化	Turn on system service optimization
+打开设置	Open settings
+打开辅助瞄准设置	Open aim assist settings
+打开通电自启设置	Open power-on auto-boot settings
+执行失败	Execution failed
+扫描中...	Scanning...
+扫描失败，请重新扫描！	Scan failed, please scan again!
+扫描完成	Scan complete
+扫描完成，核心频率超频 	Scan complete, core frequency overclock
+扫描超频方案	Scan overclock profiles
+扫描过程预计需要10-40分钟，关闭此界面后需要重新扫描	Scanning takes about 10-40 minutes; closing this screen requires rescanning
+扫码体验便捷服务	Scan QR code for quick service
+扫码完成支付	Scan to pay
+找不到可用的麦克风，请检查录音设备	No usable microphone found, please check your recording device
+折线图	Line chart
+抱歉，当前无法切换至超能模式。请连接原装电源适配器后重试。	Sorry, Super mode is unavailable right now. Please connect the original power adapter and retry.
+抱歉，您的设备暂不支持通过小天切换超能模式。	Sorry, your device doesn't support switching Super mode via Xiaotian yet.
+抱歉，您的设备暂不支持通过小天设置屏光同步。	Sorry, your device doesn't support setting screen-light sync via Xiaotian yet.
+拒绝	Reject
+拒绝连接设备	Rejected devices
+拯救者er都在玩儿	What Legion players are playing
+拯救者光环	Legion Halo
+拯救者玩家评测	Legion player reviews
+指定颜色	Custom color
+按 	Press
+按 delete 键可删除	Press Delete to remove
+按占用磁盘空间	By disk space used
+按最近启动时间	By last launched
+按照每个游戏的自定义助手设置进行优化	Optimize using each game's custom assistant settings
+排序主题 	Sort themes
+排序方式	Sort by
+接入电源后立即开机	Power on immediately when plugged in
+接口类型	Interface type
+接口类型 	Interface type
+接口请求失败：	API request failed:
+接口错误	API error
+控制LOGO灯开关	Toggle LOGO light
+控制优化	Control optimization
+推荐	Recommended
+推荐图标	Recommended icon
+推荐游戏	Recommended games
+推荐率	Recommendation rate
+推荐率${v.positiveReviewRate}%	${v.positiveReviewRate}% recommend
+提交	Submit
+提交反馈	Submit feedback
+提交失败，请稍后重试	Submit failed, please try again later
+提交失败，请重试	Submit failed, please retry
+提交失败，请重试！	Submit failed, please retry!
+提交成功	Submitted
+提交成功，感谢您的反馈	Submitted, thanks for your feedback
+提交认证	Submit verification
+提升OLED屏幕寿命	Extend OLED screen life
+提示	Notice
+提示：G-SYNC开启时此开关不生效	Note: this switch has no effect when G-SYNC is on
+提示：当前仅支持JJ斗地主中的斗地主、欢乐斗地主、闪电斗地主、赖子斗地主模式	Note: currently only supports Dou Dizhu, Happy, Lightning and Laizi modes in JJ Dou Dizhu
+提示：此为测试版功能，可能存在功能或性能上的不稳定问题，请谨慎使用	Note: this is a beta feature and may be unstable; use with care
+提示信息	Notice
+提醒我	Remind me
+提高画面对比度	Increase image contrast
+搜索	Search
+搜索功能或游戏	Search features or games
+搜索建议	Search suggestions
+搜索结果	Search results
+搜索运营位_	Search promo_
+摄氏度	°C
+摄氏度，切换温度数据来源	°C, switch temperature data source
+播放屏光同步视频	Play screen-light sync video
+播放灯效操作指引	Play lighting guide
+播放灯效操作指引视频	Play lighting guide video
+操作	Actions
+支付失败	Payment failed
+支付成功	Payment successful
+支付时间	Payment time
+支付状态	Payment status
+支持	Support
+支持使用：	Supported for:
+支持场景：	Supported scenarios:
+支持游戏列表	Supported games
+支持的游戏列表	Supported games list
+支持的游戏列表\n              	Supported games list
+收藏	Favorite
+收藏：	Favorites:
+收藏到我的	Add to my favorites
+收藏成功	Added to favorites
+收藏时间：	Favorited at:
+收起	Collapse
+收起侧边栏	Collapse sidebar
+收起区服列表	Collapse server list
+收起客户端列表	Collapse client list
+收起导航	Collapse navigation
+收起详情	Collapse details
+收起语音社区	Collapse voice communities
+放大图片	Enlarge image
+教程分类	Tutorial categories
+散点图	Scatter chart
+散热状态提示，建议清洁保养	Cooling warning: cleaning and maintenance recommended
+敬请期待	Coming soon
+数据初始化错误	Data initialization error
+数据宽度 	Data width
+数据视图	Data view
+文件上传失败，请重试！	File upload failed, please retry!
+文件大小超过${o.b}！	File size exceeds ${o.b}!
+文件格式异常，非图片	Invalid file format, not an image
+文件读取失败	Failed to read file
+文件读取失败，请重试	Failed to read file, please retry
+断开电源时，切换屏幕刷新率至	When unplugged, switch screen refresh rate to
+新人福利	New user perks
+新人福利，点击免费试用	New user perks, click for free trial
+新增主题	Add theme
+新增存储空间管理	New: storage management
+新增游戏	Add game
+新增游戏日历	New: game calendar
+新增预约量排行	New: pre-registration ranking
+新游	New games
+新用户限时福利：加速天卡\n      	New user limited offer: 1-day accelerator pass
+方向	Direction
+方形电源口接入电源后立即开机	Power on immediately when the square power port is plugged in
+旋转光谱	Rotating spectrum
+无修复项	Nothing to repair
+无准心	No crosshair
+无匹配数据	No matching data
+无效的realm	Invalid realm
+无效的ST	Invalid ST
+无效的图形验证码	Invalid captcha
+无效的用户名	Invalid username
+无效的请求参数	Invalid request parameters
+无散热架	No cooling stand
+无数据	No data
+无此用户	User not found
+无法使用麦克风，请检查设备	Can't use the microphone, please check the device
+无线网卡	Wireless network card
+日照金山	Golden mountain sunrise
+旭日图	Sunburst chart
+时长榜	Play time ranking
+时间	Time
+星期一	Monday
+星期三	Wednesday
+星期二	Tuesday
+星期五	Friday
+星期六	Saturday
+星期四	Thursday
+星期日	Sunday
+是否保存对自定义模式的更改？	Save changes to the custom mode?
+是否保存并应用对自定义模式的更改？	Save and apply changes to the custom mode?
+是否删除	Delete?
+是否删除“${e.name}”？	Delete "${e.name}"?
+是否删除我分享的自定义?	Delete my shared custom mode?
+是否删除我的自定义?	Delete my custom mode?
+是否卸载脚步声增强工具	Uninstall the footstep enhancement tool?
+是否取消本次对灯效的调整？	Discard changes to the lighting effect?
+是否将自定义内容恢复至默认状态？	Restore custom content to default?
+是否开启	Enable?
+是否恢复到以下模式的性能参数？ 	Restore performance parameters to the following mode?
+是否是IdeaPad机型 	Is IdeaPad model
+是否是ThinkPad机型	Is ThinkPad model
+是否要删除“${e.name}”？	Delete "${e.name}"?
+是否要删除当前性能趋势？	Delete the current performance trend?
+是否领取新人福利：1天网游加速器VIP会员！	Claim new user perk: 1-day accelerator VIP membership?
+显卡	Graphics card
+显卡动态功耗调节；根据CPU的功耗占用情况，可分配给GPU额外的最大功耗；数值越高，在侧重GPU的应用中性能越强	GPU dynamic boost; extra max power given to the GPU based on CPU power usage. Higher = better performance in GPU-heavy apps
+显卡动态功耗调节；根据GPU的功耗占用情况，可分配给CPU额外的最大功耗；数值越高，在侧重CPU的应用中性能越强	Dynamic power; extra max power given to the CPU based on GPU power usage. Higher = better performance in CPU-heavy apps
+显卡名称  	GPU name
+显卡核心频率偏移量显卡核心频率的超频数值；频率越高，显卡性能越强，但会带来温度上涨和功耗的提升，同时会影响设备稳定性	GPU core clock offset: overclock value for the GPU core. Higher = stronger GPU, but more heat, more power and less stability
+显卡模式	GPU mode
+显卡灯	GPU light
+显卡的可调节功耗值；数值越高，显卡性能越强，散热压力越大	Adjustable GPU power; higher = stronger GPU performance, more heat
+显存占用	VRAM usage
+显存占用：	VRAM usage:
+显存占用不能为空	VRAM usage cannot be empty
+显存占用率(%)	VRAM usage (%)
+显存大小  	VRAM size
+显存频率偏移量显卡显存频率的超频数值；频率越高，显存速率越快，但会带来温度上涨和功耗的提升，同时会影响设备稳定性	VRAM clock offset: overclock value for GPU memory. Higher = faster VRAM, but more heat, more power and less stability
+显示	Display
+显示/隐藏状态	Show/hide status
+显示付款码	Show payment code
+显示器	Display
+显示器设备	Display devices
+显示密码	Show password
+显示模式	Display mode
+显示模式提示	Display mode tip
+显示确认密码	Show confirm password
+晴朗	Clear sky
+智能	Smart
+智能体设置	Agent settings
+智能内存调度	Smart memory scheduling
+智能显示模式	Smart display mode
+智能显示模式更省电	Smart display mode saves more power
+智能记录敌方闪现，实时同步倒计时提醒	Smartly tracks enemy Flash and syncs countdown reminders in real time
+智能识别我的游戏的启动并优化，助您驰骋游戏世界！	Smartly detects your game launches and optimizes them!
+智能识别游戏助手开关	Smart game assistant detection switch
+智能超频	Smart overclock
+智能超频开关	Smart overclock switch
+智能超频说明	Smart overclock info
+智能陪玩助手	Smart play assistant
+暂不升级	Not now
+暂不可用	Unavailable
+暂不打开	Not now
+暂不支持卸载	Uninstall not supported yet
+暂不支持游戏自定义	Per-game settings not supported yet
+暂停下载 	Pause download
+暂停充值公告	Top-up paused notice
+暂无	None
+暂无即将开始的活动	No upcoming events
+暂无反馈记录哦～	No feedback records yet~
+暂无可用的音色	No voices available
+暂无可购买的会员套餐	No membership plans available
+暂无商品	No products
+暂无已安装游戏	No installed games
+暂无库存	Out of stock
+暂无当前游戏的性能监控图！	No performance chart for this game!
+暂无数据	No data
+暂无未读消息哦 ！	No unread messages!
+暂无游戏	No games
+暂无监控记录！	No monitoring records!
+暂无记录	No records
+暂无设备	No devices
+暂无详细信息	No details
+暂无进行中的活动	No ongoing events
+暂无远控记录	No remote control records
+暂未填写评测内容...	No review content yet...
+暂未开通	Not subscribed
+暂未提供	Not available
+暂未选择区服	No server selected
+暗	Dark
+暗态增强	Dark enhancement
+暗部增强场景设置	Dark enhancement scene settings
+暗黑4	Diablo IV
+暗黑增强	Dark boost
+暗黑增强初始化超时，请重试	Dark boost init timed out, please retry
+暗黑增强显示说明	Dark boost info
+暗黑增强设置	Dark boost settings
+更多	More
+更多功能，敬请期待！	More features coming soon!
+更多操作	More actions
+更多操作 	More actions
+更多问题	More questions
+更多问题分类	More question categories
+更好的影音效果	Better audio & video
+更换背景	Change background
+更新	Update
+更新中	Updating
+更新成功	Updated
+最低	Lowest
+最佳图像优化	Best image optimization
+最佳图像优化设置	Best image optimization settings
+最佳性能	Best performance
+最佳能效	Best efficiency
+最佳设置	Best settings
+最大CPU超频值	Max CPU overclock value
+最大分辨率  	Max resolution
+最大化	Maximize
+最大插槽数  	Max slots
+最小化	Minimize
+最常玩的游戏	Most played games
+最新版本 	Latest version
+最肝的游戏	Most grinded game
+最近启动：	Last launched:
+最近在玩	Recently played
+最近游戏	Recent games
+最高游戏时长	Longest play time
+有不符合规范的内容，请仔细检查！	Some content doesn't meet the guidelines, please check!
+有修复项	Repairs available
+有其他散热装置	Other cooling device
+有效期：	Valid until:
+有效期至 	Valid until
+有散热架	Cooling stand
+有线网卡	Wired network card
+服务中心	Service center
+服务内容	Service details
+服务未就绪	Service not ready
+期待值	Anticipation
+未加速	Not accelerated
+未启动	Not started
+未安装	Not installed
+未安装的游戏，不支持优化	Games not installed can't be optimized
+未开启	Off
+未找到本地游戏，请安装游戏后重试	No local games found, please install a game and retry
+未找到该游戏的卸载程序	Uninstaller for this game not found
+未支付	Unpaid
+未检测到可用的麦克风，请在系统声音设置里插入或启用真实麦克风后重试	No usable microphone detected; plug in or enable a real mic in system sound settings and retry
+未检测到可用的麦克风，请插入或启用真实麦克风后重试	No usable microphone detected; plug in or enable a real mic and retry
+未检测到支持的游戏	No supported games detected
+未添加	Not added
+未登录	Not signed in
+未知游戏	Unknown game
+未获得麦克风权限，请在系统设置中允许后重试	No microphone permission; allow it in system settings and retry
+未连接电源时不支持开启屏光同步主题	Screen-light sync themes need the power adapter connected
+本周	This week
+本机信息	This PC
+本机内存共	Total memory
+本机名称	PC name
+本机图片	Local image
+机器学习、AI芯片优化	Machine learning, AI chip optimization
+机器学习、AI芯片优化\n          	Machine learning, AI chip optimization
+机器学习\n        	Machine learning
+杂志	Magazine
+条/页	/page
+条未读	unread
+条码编号	Barcode number
+来源：	Source:
+极速	Extreme
+极速响应	Extreme response
+查看	View
+查看图片	View image
+查看我的订单	View my orders
+查看我的订单\n      	View my orders
+查看我的订单\n        	View my orders
+查看教程	View tutorial
+查看活动详情	View event details
+查看游戏详情	View game details
+查看用户体验改进计划	View User Experience Improvement Program
+查看记录 	View records
+查看设备二维码	View device QR code
+查看评测详情	View review details
+查看详情	View details
+查看隐私政策	View privacy policy
+柱状图	Bar chart
+标准	Standard
+标准字体	Standard font
+标签	Tags
+树图	Tree chart
+校验是否为新设备失败	Failed to check whether this is a new device
+校验码错误	Wrong verification code
+样式	Style
+核心图像处理及视频计算设备	Core image processing and video computing device
+核心数 	Cores
+核心电压偏移量；调整CPU核心电压，会影响超频能力和超频稳定性	Core voltage offset; adjusting CPU core voltage affects overclocking headroom and stability
+根据不同的场景自动设置亮度、饱和度和对比度，达到最佳的视觉体验	Auto-sets brightness, saturation and contrast per scene for the best visuals
+根据任务类型自动切换独立显卡和集成显卡输出，或在NVIDIA控制面板中热切换显示模式，兼顾续航与性能	Auto-switches between dGPU and iGPU output by task, or hot-switch display mode in NVIDIA Control Panel, balancing battery and performance
+根据供电状态自动切换	Auto-switch by power state
+根据供电状态自动切换\n          	Auto-switch by power state
+根据相关法律法规，需完成实名认证并年满18周岁才可获取游戏。 实名信息提交后不可修改，请谨慎填写。	By law, you must complete real-name verification and be 18+ to get games. Real-name info can't be changed after submission, fill it in carefully.
+根据相关法律法规，需年满18周岁才可获取游戏。	By law, you must be 18+ to get games.
+桑基图	Sankey chart
+检查应用是否有新版本	Check for app updates
+检查更新	Check for updates
+检查资源失败，请重试	Resource check failed, please retry
+检测到NN语音社区组件已被卸载，请前往官网重新安装Legion Zone恢复！	NN voice community component was uninstalled; reinstall Legion Zone from the official site to restore it!
+棋牌	Board & card
+榜单列表	Rankings
+模型下载失败，请重试	Model download failed, please retry
+模型准备失败，请重试	Model preparation failed, please retry
+模型还未就绪，请稍后再试	Model not ready, please try again later
+模式	Mode
+模式 ：	Mode :
+模式1	Mode 1
+模式2	Mode 2
+模式3	Mode 3
+模式名称	Mode name
+模式名称不能为空	Mode name cannot be empty
+模式的性能仪表盘与存储空间管理	mode performance dashboard and storage management
+模式说明	Mode info
+模拟	Simulation
+横向样式	Horizontal style
+横向选择	Horizontal select
+款游戏	 games
+款游戏，免费送一天加速	 games, get one free day of acceleration
+正在下载变声模型...	Downloading voice model...
+正在优化	Optimizing
+正在优化..	Optimizing..
+正在使用，关闭后可设置灯效\n    	In use; turn it off to set lighting
+正在准备变声模型…	Preparing voice model…
+正在准备录音模型，请稍后再试	Preparing recording model, please try again later
+正在初始化...	Initializing...
+正在初始化工具...	Initializing tool...
+正在加载...	Loading...
+正在加载引擎...	Loading engine...
+正在加速	Accelerating
+正在变声，请稍候…	Changing voice, please wait…
+正在变声…	Changing voice…
+正在处理上一个变声操作，请稍后重试	Processing previous voice change, please try again later
+正在安装...	Installing...
+正在安装变声驱动...	Installing voice changer driver...
+正在开启...	Turning on...
+正在录音…（最长15秒）	Recording… (max 15 s)
+正在扫描超频方案…	Scanning overclock profiles…
+正在播放	Playing
+正在播放变声结果…	Playing changed voice…
+正在校验文件...	Verifying files...
+正在检查资源...	Checking resources...
+正在测距中，不允许修改分辨率	Ranging in progress, resolution can't be changed
+正在获取游戏区服、模式、节点信息	Getting game server, mode and node info
+正在获取游戏区服、节点信息	Getting game server and node info
+正在获取配置...	Getting config...
+正在获取音色目录...	Getting voice catalog...
+正在调起卸载程序	Launching uninstaller
+正在进行中	In progress
+正在验证身份...	Verifying identity...
+正面	Front
+此为测试版功能，可能存在功能或性能上的不稳定问题，请谨慎使用。	This is a beta feature and may be unstable; use with care.
+此刻	Now
+每人只能领取一次	One claim per person
+沉浸样式	Immersive style
+没拿到显示器分辨率信息	Couldn't get display resolution info
+没有录到声音，请重试	No sound recorded, please retry
+没有我想加速的客户端	The client I want to accelerate isn't listed
+没有搜索到您要找的内容，回到	Nothing found, go back to
+没有更多了	No more
+没有更多了~~	No more~~
+波浪	Wave
+注意：	Note:
+活动	Events
+活动与公告	Events & announcements
+活动公告	Event announcements
+活动列表	Event list
+活动提醒	Event reminders
+活动提醒订阅成功，活动上线后将会为您发送通知	Event reminder subscribed; you'll be notified when it goes live
+活动角标	Event badge
+活动详情	Event details
+活动进行时	Event live
+流星	Meteor
+流星加速器停止服务提醒	Meteor Accelerator service ending notice
+流星加速器服务即将暂停	Meteor Accelerator service will be suspended soon
+流星彩虹	Meteor rainbow
+流量	Traffic
+测试版	Beta
+浏览	Browse
+浏览本地文件	Browse local files
+浏览本地目录	Browse local folder
+浏览游戏路径	Browse game path
+海克斯符文决策辅助	Hextech augment assistant
+海克斯符文决策辅助开关	Hextech augment assistant switch
+海克斯符文决策辅助说明	Hextech augment assistant info
+海克斯符文推荐	Hextech augment recommendations
+消息	Messages
+消息，	Messages,
+消息中心	Message Center
+涟漪	Ripple
+涟漪散点图	Ripple scatter chart
+混合	Hybrid
+混合显示模式	Hybrid display mode
+混合显示模式更省电	Hybrid display mode saves more power
+混合模式	Hybrid mode
+添加	Add
+添加+	Add+
+添加主题	Add theme
+添加位置	Add position
+添加允许设备	Add allowed device
+添加失败	Add failed
+添加失败,请稍后重试	Add failed, please try again later
+添加成功	Added
+添加拒绝设备	Add rejected device
+添加本地游戏	Add local game
+添加本地游戏的exe进程： 	Add local game exe process:
+添加桌面快捷方式	Add desktop shortcut
+添加游戏	Add game
+添加游戏开启游戏助手，助您驰骋游戏世界！	Add games to enable the game assistant!
+添加灯区	Add light zone
+添加设备	Add device
+添加设备 	Add device
+添加颜色	Add color
+清理888M内存	Free 888M memory
+清理内存	Clean memory
+清空	Clear
+清除图片	Clear image
+清除选择	Clear selection
+渐变	Gradient
+温度	Temperature
+温度(℃)	Temperature (℃)
+温度：	Temperature:
+温度不能为空	Temperature cannot be empty
+温馨提示：失焦后会自动停止页面的渲染，避免占用性能过高；数据会一直抓取，在恢复焦点后重新绘制页面。	Tip: rendering pauses when the window loses focus to save performance; data keeps being collected and the page redraws when focus returns.
+游戏	Games
+游戏专属工具	Game-specific tools
+游戏专属工具 	Game-specific tools
+游戏中心	Game Center
+游戏中心升级：下游戏、领福利、玩手游、逛社区，一站搞定。原「PC 玩手游」「游戏社区-游戏天地」现已并入「游戏中心」。5/5	Game Center upgrade: download games, claim perks, play mobile games and browse the community in one place. "Mobile games on PC" and "Game community" are now part of "Game Center". 5/5
+游戏中心导航	Game Center navigation
+游戏伙伴	Game companion
+游戏伙伴悬浮球	Game companion floating ball
+游戏伙伴悬浮球设置	Game companion floating ball settings
+游戏伙伴悬浮球说明	Game companion floating ball info
+游戏内，实时变换多样音色，助你畅玩每一局	Change your voice in real time in game, enjoy every match
+游戏内，实时监控FPS、设备性能参数等信息	Monitor FPS and device performance in real time in game
+游戏内，现在粘滞键开启，避免出现粘滞键发热导致游戏失焦	In game, Sticky Keys is enabled to avoid losing game focus from Sticky Keys
+游戏内唤起无反应，可在“设置-图像-显示设置”中调整游戏为无边框	If it doesn't open in game, set the game to borderless in "Settings - Graphics - Display"
+游戏内开启后音量条将展示在游戏上层，若游戏中无法使用，请检查游戏内音频设置	When on, the volume bar shows over the game; if it doesn't work, check the game's audio settings
+游戏内测	Game beta
+游戏内语音、NN语音社区、录音试听。变声仅作用于麦克风输入，不影响游戏声音输出。\n      	In-game voice, NN voice community, record & preview. Voice change only affects mic input, not game audio.
+游戏列表	Game list
+游戏加速器设置	Game accelerator settings
+游戏占用磁盘大小	Game disk size
+游戏变声	Game voice changer
+游戏变声，	Game voice changer,
+游戏可在游戏中心随时重新安装	Games can be reinstalled anytime in Game Center
+游戏名称	Game name
+游戏启动时自动优化性能	Auto-optimize performance when a game launches
+游戏喜加一	Free games
+游戏圈热点	Gaming news
+游戏大事件	Major game events
+游戏大事件列表	Major game events list
+游戏平台	Game platforms
+游戏开黑，实时变声	Real-time voice change for squad play
+游戏性能趋势图	Game performance trend
+游戏总时长	Total play time
+游戏总次数	Total sessions
+游戏截图	Game screenshots
+游戏数据周期	Game data period
+游戏日历与大事件	Game calendar & events
+游戏日历加载中	Loading game calendar
+游戏日历加载失败	Game calendar failed to load
+游戏时刻数据	Game moment data
+游戏智能优化	Smart game optimization
+游戏智能优化\n        	Smart game optimization
+游戏暗部提亮	Brighten dark game areas
+游戏更新	Game updates
+游戏正在运行中，请先开启工具再启动游戏	Game is running; enable the tool first, then launch the game
+游戏没找到？这里可以手动添加哦	Game not found? Add it manually here
+游戏特性	Game features
+游戏画质	Graphics quality
+游戏画质不能为空	Graphics quality cannot be empty
+游戏自定义设置	Per-game custom settings
+游戏订单	Game orders
+游戏设置	Game settings
+游戏陪玩	Game buddy
+游戏预约	Game pre-registration
+满意	Satisfied
+满意度	Satisfaction
+满意度评价	Satisfaction rating
+漏斗图	Funnel chart
+澳门	Macau
+激活码	Activation code
+激活码分配中，请等待......	Allocating activation code, please wait......
+激活码支付页面	Activation code payment page
+激活码正在加速向你跑来	Your activation code is on its way
+激活码订单	Activation code orders
+激活码购买	Buy activation code
+激活码购买结果	Activation code purchase result
+激活码走丢了...	Activation code got lost...
+火爆榜	Hot ranking
+灯光位置	Light position
+灯光效果	Light effect
+灯效	Lighting
+灯效主题	Lighting theme
+灯效操作指引	Lighting guide
+灯效设置\n    	Lighting settings
+点击【热门自定义模式】，查看或一键收藏大神创建的自定义模式！	Click [Popular custom modes] to view or save custom modes made by experts!
+点击关闭	Click to close
+点击刷新	Click to refresh
+点击刷新页面	Click to refresh page
+点击发送反馈	Click to send feedback
+点击太快了，请慢点！	Clicking too fast, slow down!
+点击太频繁了，请慢点！	Clicking too often, slow down!
+点击开启	Click to enable
+点击我的主题库	Click My theme library
+点击登录	Click to sign in
+点击跳转到QQ群	Click to open QQ group
+点击输入框，按下快捷键组合	Click the box and press the key combination
+点击这里	Click here
+点击重试	Click to retry
+点此查看激活码	Click to view activation code
+点赞	Like
+点赞成功	Liked
+热力图	Heatmap
+热点资讯	Hot news
+热销	Best sellers
+热键修改失败	Hotkey change failed
+热门主题	Popular themes
+热门搜索	Popular searches
+热门活动	Popular events
+热门玩法	Popular modes
+热门自定义模式	Popular custom modes
+热门赛事	Popular tournaments
+照明	Lighting
+熄灭	Off
+版本	Version
+版权所有©2026 联想集团所属企业	Copyright ©2026 Lenovo Group
+状态	Status
+狠心关闭	Close anyway
+独显	dGPU
+独显与集显协同工作	dGPU and iGPU work together
+独显模式	dGPU mode
+独显模式性能更强	dGPU mode, stronger performance
+独角兽	Unicorn
+猜你喜欢	You may like
+猜你喜欢_	You may like_
+玩家优化\n                	Player optimizations
+玩机论坛	Forum
+瓦罗兰特	Valorant
+生产日期	Manufacture date
+生存	Survival
+用失败:	Failed:
+用户体验改进计划	User Experience Improvement Program
+用户名已经存在	Username already exists
+用户名格式不正确，手机或邮箱格式有问题	Invalid username; phone or email format is wrong
+用户头像	User avatar
+用户已存在	User already exists
+用户时长不足，被T或者时间暂停状态	Not enough time left, kicked or time paused
+由迅游提供变声服务支持	Voice changer service provided by Xunyou
+申请	Apply
+申请测试	Apply for testing
+申请测试失败，请稍后重试	Test application failed, please try again later
+申请测试资格	Apply for test access
+申请退款	Request refund
+电池	Battery
+电池剩余时间	Battery time left
+电池名称	Battery name
+电池性能是待机时间、设备移动性的基础	Battery performance is the basis of standby time and mobility
+电池状态	Battery status
+电池类型	Battery type
+电流	Current
+电源	Power
+电源模式	Power mode
+电源模式联动	Power mode link
+电源状态	Power status
+电源计划	Power plan
+电脑图标	PC icon
+电脑性能趋势图	PC performance trend
+电脑的核心，为构成此电脑的中心电路板	The PC's core: the main circuit board of this computer
+电脑的运算和控制核心	The PC's computing and control core
+画质优先	Quality first
+画面饱和度设置	Image saturation settings
+登录	Sign in
+登录即可创建、查看更多自定义模式	Sign in to create and view more custom modes
+登录后可查看	Sign in to view
+登录状态已失效，请重新登录后使用变声	Sign-in expired; sign in again to use the voice changer
+登录立即体验	Sign in to try now
+监控内容样式	Monitor content style
+监控内容设置	Monitor content settings
+监控时长	Monitoring duration
+监控记录	Monitoring records
+监控记录名称	Monitoring record name
+监控项	Monitored items
+目前测距工具仅适配16：9显示器，其他比例显示器使用可能无法正常测距。	The ranging tool currently only supports 16:9 displays; other ratios may not range correctly.
+目录设置失败，请重新选择	Folder setup failed, please choose again
+直接使用	Use directly
+相关游戏	Related games
+相同类型账号不能绑定	Accounts of the same type can't be linked
+真实姓名	Real name
+真的要关闭自动续费吗？	Really turn off auto-renewal?
+矩形树图	Treemap
+矩形选择	Rectangle select
+硬件ID   	Hardware ID
+硬件详情	Hardware details
+硬盘	Drive
+硬盘使用率	Drive usage
+硬盘名称	Drive name
+硬盘类型	Drive type
+确 定	OK
+确定	OK
+确定\n      	OK
+确定使用自定义模式？	Use custom mode?
+确定卸载《${l(a)}》吗？	Uninstall "${l(a)}"?
+确定添加游戏	Confirm add game
+确定要关闭右键菜单吗？	Turn off the right-click menu?
+确定要卸载这个游戏吗？	Uninstall this game?
+确认	Confirm
+确认下载	Confirm download
+确认删除吗?	Confirm delete?
+确认后所有游戏都将切换为使用全局配置？	After confirming, all games will use the global config?
+确认安装	Confirm install
+确认密码	Confirm password
+确认将此设备从${s}列表移除。	Remove this device from the ${s} list.
+确认将此设备从设备列表移除。	Remove this device from the device list.
+确认打开	Confirm open
+确认是否要删除当前配置的客户端？	Delete the currently configured client?
+确认添加	Confirm add
+确认要取消预约与关注此游戏吗 ？	Cancel pre-registration and unfollow this game?
+确认要现在重启设备吗 ？	Restart the device now?
+确认重启	Confirm restart
+确认重启设备	Confirm device restart
+磁盘已使用	Disk used
+磁盘已使用 	Disk used
+磁盘用量：	Disk usage:
+磁盘空间	Disk space
+磁盘空间不足	Not enough disk space
+磁盘空间使用超过	Disk usage exceeds
+磁盘空间提醒阈值	Disk space alert threshold
+社区	Community
+社区消息	Community messages
+社区首页	Community home
+移除	Remove
+移除允许设备 	Remove allowed device
+移除失败	Remove failed
+移除成功	Removed
+移除拒绝设备 	Remove rejected device
+移除此位置	Remove this position
+移除此设备	Remove this device
+移除颜色	Remove color
+程序bug	Software bug
+空间不足，点击去管理已安装的游戏。	Not enough space, click to manage installed games.
+空间管理	Storage management
+立即	Now
+立即体验	Try now
+立即使用	Use now
+立即修复	Repair now
+立即充值	Top up now
+立即分享	Share now
+立即升级	Upgrade now
+立即卸载	Uninstall now
+立即卸载 	Uninstall now
+立即参加	Join now
+立即启动	Launch now
+立即安装	Install now
+立即快装	Quick install now
+立即更新	Update now
+立即登录	Sign in now
+立即续费	Renew now
+立即续费\n      	Renew now
+立即购买	Buy now
+立即重启	Restart now
+立即预购	Pre-order now
+立即领取	Claim now
+竖向样式	Vertical style
+第${i.pop()+1}区	Zone ${i.pop()+1}
+第{seriesId}个系列是一个{seriesType}，	Series {seriesId} is a {seriesType},
+第{seriesId}个系列是一个表示{seriesName}的{seriesType}，	Series {seriesId} is a {seriesType} showing {seriesName},
+第1区	Zone 1
+第2区	Zone 2
+等待中	Waiting
+等待中...	Waiting...
+策略	Strategy
+筛选	Filter
+签约时间	Signed on
+签约渠道	Signing channel
+管理充电模式	Manage charging mode
+管理已安装的游戏	Manage installed games
+管理磁盘空间与大文件	Manage disk space and large files
+箭头	Arrow
+箱型图	Box plot
+米哈游启动器	miHoYo launcher
+粘滞键	Sticky Keys
+粘滞键\n        	Sticky Keys
+粘滞键已关闭	Sticky Keys off
+粘滞键已开启	Sticky Keys on
+粘滞键锁定	Sticky Keys lock
+精准增强覆盖标量	Precision boost overdrive scalar
+精度提升	Precision boost
+精选、福利活动、PC玩手游、火爆预约、排行榜、游戏天地、游戏库	Featured, perks, mobile games on PC, hot pre-orders, rankings, game world, game library
+系统下显示大小	Size shown in system
+系统分辨率不支持	System resolution not supported
+系统将关闭独立显卡，只使用集成显卡，可进一步提升电脑续航。请注意，不建议在游戏或者GPU密集使用的情况下开启	The system will turn off the dGPU and use only the iGPU for longer battery life. Not recommended while gaming or for GPU-heavy work
+系统服务优化	System service optimization
+系统服务优化开关	System service optimization switch
+系统服务优化说明	System service optimization info
+系统未允许桌面应用访问麦克风，请在「Windows 设置 → 隐私和安全性 → 麦克风」里打开该开关后重试	Desktop apps aren't allowed to use the microphone; turn it on in "Windows Settings → Privacy & security → Microphone" and retry
+系统繁忙，请稍后再试！	System busy, please try again later!
+系统风扇转速：	System fan speed:
+约 80MB	About 80MB
+纵向选择	Vertical select
+线图	Line chart
+线路空	No route
+线路连接失败	Route connection failed
+组队大厅	Team lobby
+绑定成功	Linked successfully
+绑定手机号	Link phone number
+绑定账号不符合规则	Linked account doesn't meet the rules
+结合机器学习或AI芯片，在启动游戏时智能调节设备功耗，提高游戏FPS	Uses machine learning or the AI chip to smartly adjust device power when launching games to raise FPS
+结束引导	End guide
+结束日期	End date
+结束时间	End time
+绝地求生	PUBG
+绝地求生2	PUBG 2
+绝地求生测距设置	PUBG ranging settings
+绝地求生物资点设置	PUBG loot spot settings
+继续	Continue
+继续上传	Continue upload
+继续下载	Continue download
+继续下载 	Continue download
+续费管理	Renewal management
+综合游戏时长	Overall play time
+综合热度排行	Overall popularity ranking
+缓存区太小	Buffer too small
+编辑	Edit
+编辑主题	Edit theme
+编辑主题 	Edit theme
+缩小图片	Shrink image
+网卡	Network card
+网卡名称	Network card name
+网卡版本  	Network card version
+网卡硬件ID	Network card hardware ID
+网易发烧游戏	NetEase hardcore games
+网游	Online games
+网游加速	Game acceleration
+网游加速\n      	Game acceleration
+网游加速器续费	Accelerator renewal
+网络未连接，请检查网络。重新再试哦！	Network not connected, please check your network and try again!
+网络游戏加速器	Online game accelerator
+网络设备	Network devices
+老六点位	Sneaky spots
+老六点位推荐	Sneaky spot recommendations
+老六点位推荐开关	Sneaky spot recommendations switch
+老六点位推荐说明	Sneaky spot recommendations info
+联想客服QQ：800182717\n  	Lenovo support QQ: 800182717
+联想微信公众号	Lenovo WeChat official account
+联想服务\r\n        	Lenovo service
+联想服务始终陪伴在你身边	Lenovo service is always with you
+联想服务小程序	Lenovo service mini-program
+联想服务搬到「更多」菜单，设置，反馈，服务一站解决。4/5	Lenovo service moved to the "More" menu: settings, feedback and service in one place. 4/5
+联想服务搬到更多菜单	Lenovo service moved to the More menu
+联系方式	Contact info
+背面	Back
+脚步声增强初始化失败，请重试	Footstep enhancement init failed, please retry
+脚步声增强初始化超时，请重试	Footstep enhancement init timed out, please retry
+腾讯应用宝无界跨端引擎	Tencent Yingyongbao cross-platform engine
+自动	Auto
+自动下载	Auto download
+自动切换刷新率	Auto-switch refresh rate
+自动切换刷新率提示	Auto-switch refresh rate tip
+自动创建快捷方式	Auto-create shortcuts
+自动启动游戏	Auto-launch game
+自动推荐当前地图的最佳隐蔽位置，助你出其不意掌控全局	Auto-recommends the best hiding spots on the current map to catch enemies off guard
+自动模式	Auto mode
+自动超频	Auto overclock
+自定义	Custom
+自定义主题	Custom theme
+自定义主题\n        	Custom theme
+自定义位置	Custom position
+自定义图	Custom image
+自定义宏按键	Custom macro keys
+自定义快捷键	Custom hotkeys
+自定义模式	Custom mode
+自定义模式1	Custom mode 1
+自定义模式切换中，请稍等！	Switching custom mode, please wait!
+自定义模式可以任意调节各项性能参数，但存在硬件损坏风险，使用前请确保您了解相关专业知识及风险！	Custom mode lets you freely adjust performance parameters but risks hardware damage; make sure you understand the knowledge and risks before using it!
+自定义模式快捷键	Custom mode hotkey
+自定义模式设置	Custom mode settings
+自定义设置	Custom settings
+自定义超频	Custom overclock
+自定义风扇曲线	Custom fan curve
+至少保留一个磁盘！	Keep at least one drive!
+色域转换	Color gamut conversion
+色彩脉冲	Color pulse
+色彩选择器	Color picker
+节点	Node
+节点列表	Node list
+若使用后无效,请更改游戏内音频设备后重试	If it doesn't work, change the game's audio device and retry
+若卸载后仍有驱动残留，请尝试重启电脑	If drivers remain after uninstalling, try restarting the PC
+若进程异常退出导致电脑没有声音，请在系统右下角声音设置内重新选择声音输出设备	If the PC has no sound after the process crashed, reselect the output device in the sound settings at bottom-right
+获取支付订单失败	Failed to get payment order
+获取游戏中心接口失败，请稍后重试！	Failed to load Game Center, please try again later!
+获取游戏列表失败，请稍后重试	Failed to get game list, please try again later
+获取私钥失败:	Failed to get private key:
+获取运营位信息失败	Failed to get promo info
+获取配置文件失败	Failed to get config file
+获取鉴权参数失败，请重试	Failed to get auth parameters, please retry
+获取音频设备列表失败，请重试	Failed to get audio device list, please retry
+获取预售游戏信息失败	Failed to get pre-sale game info
+获取验证码	Get code
+虚拟声卡启动失败，请稍后重试；若仍失败请重启 LegionZone	Virtual sound card failed to start, please try again later; if it still fails, restart LegionZone
+螺旋彩虹	Spiral rainbow
+行业通用标准	Industry standard
+角色扮演	RPG
+解约	Cancel contract
+解约成功！	Contract canceled!
+触摸板	Touchpad
+触摸板\n        	Touchpad
+触摸板已经关闭	Touchpad off
+触摸板已经开启	Touchpad on
+计时	Timer
+计时套餐	Timed plan
+计算中...	Calculating...
+订单中心	Order center
+订单信息	Order info
+订单号	Order number
+订单引导	Order guide
+订单时间	Order time
+订单状态	Order status
+认证失败	Verification failed
+记录时间：	Record time:
+记录监控记录	Record monitoring
+记得停止时间，避免时长流失！	Remember to stop the timer so you don't lose time!
+记牌器	Card counter
+记牌器\n        	Card counter
+记牌器设置失败	Card counter setup failed
+设备二维码	Device QR code
+设备代码	Device code
+设备散热	Device cooling
+设备散热情况	Device cooling status
+设备管控	Device Control
+设备管控焕新升级	Device Control refreshed
+设备管理	Device management
+设备经验分享	Device tips sharing
+设备被远程控制	Device is being remotely controlled
+设置	Settings
+设置Ctrl+Shift快捷键	Set Ctrl+Shift hotkey
+设置Windows键	Set Windows key
+设置Windows键开关	Windows key switch
+设置中心\r\n        	Settings center
+设置加速的客户端	Set client to accelerate
+设置失败，请重开抽屉重试	Setting failed, reopen the drawer and retry
+设置安全密码	Set security password
+设置客户端对应的区服、模式、节点即可一键加速	Set the client's server, mode and node for one-click acceleration
+设置客户端对应的区服、节点即可一键加速	Set the client's server and node for one-click acceleration
+设置对比度增强	Set contrast enhancement
+设置屏幕响应加速	Set screen response boost
+设置性能模式	Set performance mode
+设置暗部增强	Set dark enhancement
+设置标志灯开关	Logo light switch
+设置游戏智能优化开关	Smart game optimization switch
+设置电源模式联动	Set power mode link
+设置粘滞键	Set Sticky Keys
+设置粘滞键开关	Sticky Keys switch
+设置自动切换刷新率	Set auto-switch refresh rate
+设置自定义位置	Set custom position
+设置自定义模式快捷键	Set custom mode hotkey
+设置菜单	Settings menu
+设置触摸板开关	Touchpad switch
+设置超级省电模式	Set super power saving mode
+设置输入法切换快捷键开关	Input method switch hotkey
+设置项	Settings
+设置风扇智能启停	Fan smart start/stop
+设计电压	Design voltage
+证件信息错误，请重新输入	ID info error, please re-enter
+评价内容	Review content
+评论	Comments
+试听	Preview
+试听播放失败，请稍后重试	Preview playback failed, please try again later
+试听预设效果	Preview preset effect
+试试手动添加 	Try adding manually
+该功能不会自动开启，进入游戏后点击悬浮球即可手动启用	This feature doesn't turn on automatically; click the floating ball in game to enable it
+该功能不会自动计时，仅在悬浮球收到语音指令或您手动开启后生效	This feature doesn't time automatically; it works only after the floating ball gets a voice command or you enable it
+该游戏不存在！	This game doesn't exist!
+该游戏已经匹配当前游戏：	This game already matches:
+该音色为会员专属，开通会员后可用	This voice is members only; subscribe to use it
+该音色已下架，请选择其他音色	This voice was removed, please choose another
+该音色暂无试听音频	No preview audio for this voice
+该音色限免已结束，开通会员后可用	This voice's free period ended; subscribe to use it
+语音模式	Voice mode
+语音社区	Voice community
+说明	Info
+请不要重复收藏哦！	Already in favorites!
+请先保存编辑过得才可以分享哦！	Save your edits before sharing!
+请先切换到 自定义模式	Switch to Custom mode first
+请先设置安全密码	Set a security password first
+请先选择音色，原声无法变声哦~	Pick a voice first; the original voice can't be changed~
+请关闭3D显示后重试	Turn off 3D display and retry
+请关闭3D显示后重试！	Turn off 3D display and retry!
+请再次输入安全密码	Enter the security password again
+请启动Legion Zone客户端后重试。	Please start the Legion Zone client and retry.
+请在Windows动态光效设置中开启	Enable it in Windows Dynamic Lighting settings
+请填写姓名	Please enter your name
+请填写必填项！	Please fill in required fields!
+请填写正确格式的名称！	Please enter a valid name!
+请填写监控记录名称！	Please enter a monitoring record name!
+请填写评测内容	Please write your review
+请填写身份证号码	Please enter your ID number
+请尝试	Please try
+请尝试 	Please try
+请按键	Press a key
+请描述您遇到的问题，您也可以上传图片或视频（最多3个，每个大小不超过50M）	Describe your problem; you can also upload images or videos (up to 3, max 50MB each)
+请提供您的联系方式，以便我们能与您取得联系	Leave your contact info so we can reach you
+请插入原装电源适配器才能切换到 	Connect the original power adapter to switch to
+请插入原装电源适配器才能切换到 超能模式	Connect the original power adapter to switch to Super mode
+请求失败，请稍后再试	Request failed, please try again later
+请求超时，请稍后再试	Request timed out, please try again later
+请注意在重启前保存其他程序的数据	Save data in other programs before restarting
+请添加至少一个有效灯区	Add at least one valid light zone
+请确认是否删除，连接记录删除后不支持找回	Confirm delete; connection records can't be recovered
+请设置要加速的游戏客户端，选择好区服、模式、节点即可一键加速；	Set the game client to accelerate, pick server, mode and node for one-click acceleration;
+请设置要加速的游戏客户端，选择好区服、节点即可一键加速；	Set the game client to accelerate, pick server and node for one-click acceleration;
+请输入400字以内的内容	Enter up to 400 characters
+请输入FPS均值	Enter average FPS
+请输入功能或游戏	Enter a feature or game
+请输入名字	Enter a name
+请输入图形验证码	Enter captcha
+请输入安全密码	Enter security password
+请输入手机号	Enter phone number
+请输入搜索内容	Enter search text
+请输入新设备名称	Enter new device name
+请输入模式名称	Enter mode name
+请输入游戏名称	Enter game name
+请输入证件号码	Enter ID number
+请输入适合的游戏	Enter suitable games
+请输入问题描述	Describe the problem
+请输入验证码	Enter verification code
+请连接原装电源适配器后重试。	Connect the original power adapter and retry.
+请连接网络，查看我的自定义模式列表哦！	Connect to the network to see your custom modes!
+请选择	Select
+请选择反馈类型	Select feedback type
+请选择带FPS的监控	Select a monitor with FPS
+请选择带FPS的监控记录	Select a monitoring record with FPS
+请选择想添加游戏的路径	Select the path of the game to add
+请选择游戏画质	Select graphics quality
+请选择版本	Select version
+请选择磁盘	Select drive
+请选择要添加的游戏	Select games to add
+请选择要添加的磁盘	Select drive to add
+请选择输入描述	Select or enter description
+调整启动游戏自动优化项	Adjust auto-optimizations on game launch
+调整场景明暗度，可提高暗部场景的亮度，更好的看到房间的黑暗角落、地牢的昏暗、墙角的敌人。让游戏过程中的每一个缝隙和角落里都有明亮的视野，帮助玩家抢占先机。	Adjusts scene brightness to light up dark areas, so you can see dark room corners, dim dungeons and enemies in corners, giving you the edge.
+调整场景色彩饱和度，更好的看到草地里的坦克，麦田中的隐藏的敌人、草地里的伏地魔等。	Adjusts color saturation so you can better spot tanks in grass and enemies hiding in fields.
+调整屏幕响应速度	Adjust screen response speed
+调整鼠标跟踪精度 提升准星移动速度	Adjust mouse tracking precision, faster crosshair movement
+调节Logo灯光效果	Adjust Logo light effect
+调节灯效主题	Adjust lighting theme
+调节键盘灯光效果	Adjust keyboard light effect
+调起卸载程序失败，请稍后重试	Failed to launch uninstaller, please try again later
+象形柱图	Pictorial bar chart
+购买	Buy
+购买\n          	Buy
+购买游戏	Buy game
+资源准备失败，请重试	Resource preparation failed, please retry
+资源监控不能为空	Resource monitor cannot be empty
+资源监控器	Resource monitor
+资源监控记录	Resource monitoring records
+赛事	Esports
+赞了您	liked you
+超时	Timed out
+超级省电模式	Super power saving mode
+超能模式	Super mode
+超能模式应用成功！	Super mode applied!
+超过使用野兽模式	exceeded Beast mode usage
+超频功能需要接入电源后才能使用	Overclocking requires the power adapter
+超频失败，请稍后重试！	Overclock failed, please try again later!
+超频将会影响设备的性能和稳定性。使用前请确保您了解相关专业知识及风险。	Overclocking affects device performance and stability. Make sure you understand the knowledge and risks before using it.
+超频扫描	Overclock scan
+超频是对机器出厂规格的更改，可能导致机器或者部件故障或损害及数据丢失，对此原厂保修将不适用。	Overclocking changes factory specs and may cause device or component failure, damage or data loss, which the warranty does not cover.
+超频是对机器出厂规格的更改，可能导致机器或部件故障或损坏及数据丢失，对此原厂保修将不适用。高级超频选项只提供设置工具，但无法保证超频后设备的性能和稳定性。使用前请确保您了解相关专业知识及风险。	Overclocking changes factory specs and may cause device or component failure, damage or data loss, which the warranty does not cover. Advanced overclock options are only tools and can't guarantee performance or stability. Make sure you understand the knowledge and risks before using them.
+超频选项只提供设置工具，但无法保证超频后设备的性能和稳定性。使用前请确保您了解相关知识及风险。	Overclock options are only tools and can't guarantee performance or stability after overclocking. Make sure you understand the knowledge and risks before using them.
+超高	Ultra
+跑马灯	Marquee
+距离活动结束仅剩 ${Math.ceil(t.remainTime/86400)} 天	Only ${Math.ceil(t.remainTime/86400)} days left in the event
+距结束 	Ends in
+跨端互联，随时开玩	Cross-device, play anytime
+跳过	Skip
+跳过导航，直接到主要内容	Skip navigation, go to main content
+身份证号码	ID number
+转速	Speed
+软件许可协议	Software license agreement
+较大字体	Larger font
+较小字体	Smaller font
+辅助瞄准	Aim assist
+辅助瞄准设置	Aim assist settings
+输入的数据不合法!	Invalid input!
+输入短信验证码	Enter SMS code
+输出设备	Output device
+运行中	Running
+近7日平均时长	7-day average time
+近7日游戏时长	7-day play time
+近7日游戏时长分布	7-day play time distribution
+返回	Back
+返回上一页	Back to previous page
+返回今日	Back to today
+返回我的游戏	Back to My Games
+返回首页	Back to Home
+还原	Restore
+还原窗口	Restore window
+还原配置	Restore config
+这是一个关于“{title}”的图表。	This is a chart about "{title}".
+这是一个图表，	This is a chart,
+进入PL1功耗的时间	Time before entering PL1 power (Tau)
+进入玩机论坛	Go to forum
+进入论坛	Go to forum
+远控记录	Remote control records
+远程控制指南	Remote control guide
+远程控制教程	Remote control tutorial
+连接电源时，切换屏幕刷新率至	When plugged in, switch screen refresh rate to
+迫击炮多点测距效果示意	Mortar multi-point ranging example
+迫击炮测距	Mortar ranging
+追加	Add more
+追加反馈	Add feedback
+退出我的监控记录	Exit my monitoring records
+退出我的监控记录\n        	Exit my monitoring records
+退出设置监控记录	Exit monitoring record settings
+退出设置监控记录\n        	Exit monitoring record settings
+退出账号	Sign out
+退款中	Refunding
+适合游戏不能为空	Suitable games cannot be empty
+适合的游戏	Suitable games
+适用游戏	Applicable games
+逆时针	Counterclockwise
+选中的游戏，点击确定添加到我的游戏中	Click OK to add the selected games to My Games
+选择	Select
+选择下载目录	Choose download folder
+选择快装目录	Choose Quick Install folder
+选择您已解锁的音色，听听看变声后的效果吧~	Pick a voice you've unlocked and hear the effect~
+选择日期	Select date
+选择时间	Select time
+选择游戏目录下的启动程序exe，即可一键启动游戏	Select the game's launcher exe in its folder to launch it in one click
+选择目录	Choose folder
+选择节点，一键开启加速	Pick a node to start acceleration
+选择音色	Choose voice
+选用资源监控记录数据	Use resource monitoring record data
+逗逗游戏伙伴	DouDou game companion
+逗逗游戏伙伴订单	DouDou game companion orders
+通用	General
+通用工具 	General tools
+通用工具箱	General toolbox
+通用脚步声增强	General footstep enhancement
+通电自启	Power-on auto boot
+通知以及时接收活动上线提醒？	Allow notifications to get event reminders?
+通知样式	Notification style
+通知设置	Notification settings
+通过Fn+Q切换自定义模式	Switch custom mode with Fn+Q
+通过Legion Zone主窗口显示完整优化过程	Show full optimization progress in the Legion Zone main window
+速度	Speed
+速度调节失败，请稍后重试	Speed adjustment failed, please try again later
+逻辑处理器数量  	Logical processors
+避免弹出粘滞提示	Prevent Sticky Keys popups
+避免误切输入法	Prevent accidental input method switching
+避免误触开始菜单	Prevent accidental Start menu
+邀请评测	Review invitations
+酷蓝	Cool blue
+重启后生效	Takes effect after restart
+重命名	Rename
+重命名主题	Rename theme
+重命名主题：	Rename theme:
+重新加载	Reload
+重新扫描	Rescan
+重置	Reset
+重试	Retry
+重试下载 	Retry download
+野兽	Beast
+野兽FPS均值	Beast average FPS
+野兽模式	Beast mode
+野兽模式电源计划	Beast mode power plan
+金额	Amount
+针对性能优先/画质优先等参数进行智能调节	Smart tuning for performance-first / quality-first settings
+键盘	Keyboard
+键盘分区	Keyboard zones
+键盘灯	Keyboard light
+闪烁	Flash
+闪现计时器	Flash timer
+闪现计时器说明	Flash timer info
+闪现计时器默认开启	Flash timer on by default
+问题分类	Problem category
+问题描述	Problem description
+防误触	Anti-mistouch
+防误触设置	Anti-mistouch settings
+防误触设置\n            	Anti-mistouch settings
+降低功耗延长续航时间	Lower power, longer battery life
+限免	Free for limited time
+限免日期：	Free period:
+限免音效等你来玩	Free sound effects for a limited time
+限时	Limited time
+限时免费	Free for limited time
+限时活动	Limited-time event
+限时特价	Limited-time deal
+限时特惠券	Limited-time coupon
+随机	Random
+随机颜色	Random color
+隐私声明	Privacy statement
+隐私政策	Privacy policy
+隐藏密码	Hide password
+隐藏确认密码	Hide confirm password
+集成显卡输出至屏幕，更节能	iGPU outputs to the screen, saves more power
+集显	iGPU
+集显模式	iGPU mode
+集显模式下，HDMI不可用	HDMI is unavailable in iGPU mode
+雨滴	Raindrops
+雷神加速	LeiGod acceleration
+雷神加速\n      	LeiGod acceleration
+雷达图	Radar chart
+需要安装变声驱动后才能使用实时变声	Install the voice changer driver to use real-time voice change
+需麦克风在启用状态才会生效	Works only when the microphone is enabled
+静态	Static
+静谧呼吸	Calm breathing
+非平台	Non-platform
+非广告	Non-ad
+非法JSON	Invalid JSON
+音乐律动1	Music rhythm 1
+音乐律动2	Music rhythm 2
+音律1	Rhythm 1
+音律2	Rhythm 2
+音色：	Voice:
+音色切换失败，请重试	Voice switch failed, please retry
+音色切换未生效，请重试	Voice switch didn't take effect, please retry
+音量	Volume
+音量显示比例	Volume display scale
+音量条显示区域	Volume bar display area
+音频模块异常，请检查音频设备	Audio module error, please check audio devices
+音频设备	Audio devices
+音频设备已被禁用，请在系统设置中启用	Audio device is disabled; enable it in system settings
+页	Page
+顶部⻛扇	Top fan
+顶部风扇	Top fan
+顺时针	Clockwise
+预约关注	Pre-register & follow
+预约并关注成功！	Pre-registered and followed!
+预约榜	Pre-registration ranking
+预览图片	Preview image
+预览视频	Preview video
+领取失败，请稍后重试！	Claim failed, please try again later!
+频率	Frequency
+频率(MHz)	Frequency (MHz)
+频率：	Frequency:
+频率不能为空	Frequency cannot be empty
+颜色	Color
+风扇	Fan
+风扇全速模式	Full-speed fan mode
+风扇全速转	Fans at full speed
+风扇智能启停	Fan smart start/stop
+风扇转速	Fan speed
+风扇转速(RPM)	Fan speed (RPM)
+风扇转速：	Fan speed:
+飙升榜	Rising ranking
+饱和度	Saturation
+饼图	Pie chart
+首次使用日期	First use date
+首次使用需下载变声模型	First use requires downloading the voice model
+首次使用需安装变声模型和驱动	First use requires installing the voice model and driver
+首次使用需安装变声驱动	First use requires installing the voice changer driver
+首页	Home
+首页\r\n  	Home
+首页数据概览	Home data overview
+首页游戏大事件_游戏版本	Home major events_game version
+香港	Hong Kong
+驱动安装失败，请重试	Driver install failed, please retry
+驱动安装超时，请重试	Driver install timed out, please retry
+驱动日期   	Driver date
+驱动未安装	Driver not installed
+驱动版本  	Driver version
+高	High
+高光时刻	Highlights
+鲜艳	Vivid
+黑名单设备	Blocklisted devices
+黑白	Black & white
+黑神话：悟空	Black Myth: Wukong
+默认目录磁盘空间不足	Not enough disk space in the default folder
+默认自定义	Default custom
+鼠标	Mouse
+鼠标助手	Mouse assistant
+鼠标助手初始化超时，请重试	Mouse assistant init timed out, please retry
+鼠标助手工具须知：	Mouse assistant notes:
+鼠标助手显示说明	Mouse assistant info
+鼠标助手设置	Mouse assistant settings
+DPI循环	DPI cycle
+DPI速度可以通过拖拽滑动更改，或者点击数字手动更改点击滑轨任意位置创建新DPI，将滑动块脱离轨删除DPI	Drag the slider or click a number to change DPI. Click anywhere on the track to add a DPI step; drag a handle off the track to delete it
+LEGION ZONE外设	LEGION ZONE peripherals
+Legion M5 Pro鼠标	Legion M5 Pro mouse
+Legion M5鼠标	Legion M5 mouse
+七色呼吸	Seven-color breathing
+上一曲	Previous track
+上滚	Scroll up
+下一曲	Next track
+下滚	Scroll down
+中键	Middle button
+使用中，无法删除	In use, can't delete
+停止播放	Stop playback
+前进	Forward
+单色呼吸	Single-color breathing
+单色常亮	Single-color static
+参数	Parameters
+右摆	Tilt right
+右键	Right button
+名称设置	Name settings
+后退	Back
+回报率	Polling rate
+固定延迟	Fixed delay
+复制	Copy
+多媒体	Multimedia
+宏	Macro
+左摆	Tilt left
+左键	Left button
+常用色	Frequent colors
+开始录制	Start recording
+我的电脑	My computer
+抬起高度（LOD）	Lift-off distance (LOD)
+抬起鼠标	Lift mouse
+拯救者M7鼠标	Legion M7 mouse
+按下	Press
+按键	Buttons
+按键反应	Button response
+播放/暂停	Play/Pause
+操作输入	Input actions
+效果设置	Effect settings
+新建配置	New profile
+正常录制	Normal recording
+流光	Flowing light
+浏览器	Browser
+混彩常亮	Mixed-color static
+滑动	Slide
+滚动速度	Scroll speed
+灯光	Lighting
+灯效切换	Lighting switch
+灵敏度	Sensitivity
+狙击键	Sniper button
+确定要删除吗？	Are you sure you want to delete?
+禁用	Disable
+组合键	Key combination
+绑定到智享家：	Bind to Smart Home:
+结束录制	Stop recording
+至少保留1个左键	Keep at least one left button
+至少保留一个配置文件	Keep at least one profile
+计算器	Calculator
+请输入宏名称	Enter macro name
+请输入键盘按键	Enter a keyboard key
+请进行操作输入	Perform input actions
+请重新插拔鼠标接收器，恢复设备管理	Replug the mouse receiver to restore device management
+调色板	Palette
+输入名称	Enter name
+邮件	Mail
+配置文件	Profile
+霓虹	Neon
+静音	Mute
+音量+	Volume+
+音量-	Volume-
+默认配置	Default profile
+鼠标功能	Mouse functions
+)，虚拟机平台(VMP)。启用这些功能可能会导致在特定场景下，影响游戏性能。	) and Virtual Machine Platform (VMP). Enabling these may affect game performance in some scenarios.
+0级	Level 0
+10级	Level 10
+BIOS 设置	BIOS settings
+VMP设置超时!	VMP setting timed out!
+亮度设置失败	Brightness setting failed
+从左到右 (默认)	Left to right (default)
+使用Windows深色主题模式	Use Windows dark theme
+保 存	Save
+内存完整性	Memory integrity
+初始化失败	Initialization failed
+办公	Office
+加密中	Encrypting
+动态锁屏壁纸	Dynamic lock screen wallpaper
+卓越性能，FPS拉满	Ultimate performance, max FPS
+原点	Origin
+取 消	Cancel
+右箭头	Right arrow
+吗？	?
+启用	Enable
+启用后在特定场景下，可能会影响游戏性能。	When enabled, game performance may be affected in some scenarios.
+启用后在特定场景下，安全设置之间存在潜在的权衡，可能会影响游戏性能。	When enabled, there are trade-offs between security settings that may affect game performance in some scenarios.
+在任务栏未激活时降低任务栏亮度	Dim the taskbar when it's inactive
+宏键-Left	Macro key-Left
+宏键-Right	Macro key-Right
+左箭头	Left arrow
+已关闭	Off
+已启用	On
+应用程序路径长度限制 259 字符	App path limited to 259 characters
+当前配置有未保存的更改，是否保存？	The current profile has unsaved changes. Save?
+影音	Media
+微软在Windows 中增强了系统安全防护，开启了虚拟化的原生支持，其中包括受虚拟机监控程序保护的代码完整性(HVCI，也称为	Microsoft strengthened system security in Windows with native virtualization support, including Hypervisor-protected Code Integrity (HVCI, also called
+恢复默认设置	Restore defaults
+恢复默认设置失败	Failed to restore defaults
+恢复默认设置成功	Defaults restored
+恢复默认配置失败	Failed to restore default profile
+恢复默认？	Restore defaults?
+您的设备光效没有被LegionLigntingController控制	Your device lighting isn't controlled by LegionLightingController
+授权提示?	Authorization notice?
+提高音量	Volume up
+播放暂停	Play/Pause
+无作用	No effect
+无法获取HVCI状态	Can't get HVCI status
+无法获取VMP状态	Can't get VMP status
+无法获取驱动器号状态	Can't get drive letter status
+是否要将	Do you want to
+最多允许存在13个配置	Up to 13 profiles allowed
+未找到默认配置	Default profile not found
+深色主题	Dark theme
+灯效设置失败	Lighting setting failed
+点击激活	Click to activate
+确 认	Confirm
+确认删除吗	Confirm delete?
+确认删除配置	Confirm profile deletion
+确认恢复	Confirm restore
+确认授权	Confirm authorization
+确认要现在恢复默认设置吗?	Restore default settings now?
+程序路径超过 259 字符限制	Program path exceeds 259 character limit
+网址	URL
+网址 限制 80 字符	URL limited to 80 characters
+自动切换壁纸	Auto-change wallpaper
+自动切换桌面壁纸	Auto-change desktop wallpaper
+自动切换锁屏壁纸	Auto-change lock screen wallpaper
+自定义配置${Ae}	Custom profile ${Ae}
+自定义配置1	Custom profile 1
+虚拟化内核隔离 内存完整性(HVCI)	Core isolation memory integrity (HVCI)
+虚拟机平台(VMP)	Virtual Machine Platform (VMP)
+解密中	Decrypting
+设置VMP状态失败，系统VMP存在异常！	Failed to set VMP; system VMP has an error!
+设置失败	Setting failed
+设置失败：参数校验失败!	Setting failed: parameter check failed!
+详细设定	Advanced settings
+请先保存配置后再启用	Save the profile before enabling
+请勿短时间内频繁设置!	Don't change settings too often in a short time!
+请注意在恢复前保存其他程序的数据	Save data in other programs before restoring
+请输入合规的网址信息	Enter a valid URL
+请输入网址	Enter URL
+请选择程序	Select program
+超神模式	God mode
+配置 ${ae[_t].name} 保存失败	Failed to save profile ${ae[_t].name}
+配置的应用大小超过100M，保存失败	App size exceeds 100MB, save failed
+配置的应用证书过期或未配置证书，保存失败	App certificate expired or missing, save failed
+配置路径字符过长，添加失败	Path too long, add failed
+重启电脑后生效	Takes effect after restarting the PC
+防误触功能	Anti-mistouch
+降低任务栏亮度	Dim taskbar
+降低音量	Volume down
+颜色变化	Color change
+ * 与自动录制共用文件路径 	* Shares the file path with auto recording
+ * 仅支持中英文游戏语言；部分游戏只支持窗口模式，HDR开启时此功能效果不佳 	* Only Chinese/English game languages supported; some games only support windowed mode; works poorly with HDR on
+ * 开启手动录制后，为了保证功能正常运行，在游戏结束前不要切换主屏幕。 	* With manual recording on, don't switch the main screen until the game ends.
+ * 此功能仅在进入游戏时生效，使用 AI 游戏事件检测算法。算法仅在本地收集和处理，Lenovo 不会访问或存储这些信息，且个人身份信息不会被采集。 	* Only active in game, using an AI game event detection algorithm. Data is collected and processed locally only; Lenovo doesn't access or store it, and no personal info is collected.
+ * 该功能在设备和游戏默认显示设置和默认对局模式下效果最佳，请保持游戏和设备分辨率一致，请使用设备配备的电源适配器运行本功能。 	* Works best with default device/game display settings and default match modes. Keep game and device resolution the same, and use the device's power adapter.
+ * 部分游戏不支持所有事件；仅支持中英文游戏语言；部分游戏只支持窗口模式 	* Some games don't support all events; only Chinese/English game languages; some games only support windowed mode
+ 不再提示 	Don't show again
+ 位置设置 	Position settings
+ 全选 	Select all
+ 右上 	Top right
+ 右下 	Bottom right
+ 品质 	Quality
+ 左上 	Top left
+ 左下 	Bottom left
+ 推荐模式 	Recommended mode
+ 支持游戏 	Supported games
+ 文件路径 	File path
+ 文字提示 	Text prompts
+ 是否开启游戏陪玩？ 	Enable game buddy?
+ 最大录制长度 	Max recording length
+ 此功能使用 AI游戏事件检测算法。非个人标识符在本地处理以捕获游戏事件，Lenovo不会访问或存储。 	This feature uses an AI game event detection algorithm. Non-personal identifiers are processed locally to capture game events; Lenovo doesn't access or store them.
+ 浏览 	Browse
+ 游戏事件 	Game events
+ 英雄联盟、反恐精英2、绝地求生、刀塔2、坦克世界、永劫无间 、Apex英雄、战舰世界 	League of Legends, Counter-Strike 2, PUBG, Dota 2, World of Tanks, Naraka: Bladepoint, Apex Legends, World of Warships
+ 视频生成中: 	Generating video:
+ 视频生成失败 	Video generation failed
+ 视频生成暂停 	Video generation paused
+ 视频队列生成进度 	Video queue progress
+ 语音提示 	Voice prompts
+ 透明度设置 	Opacity settings
+ 风格选择 	Style
+ 高光时刻 	Highlights
+ 高光片段长度 	Highlight clip length
+* 彩虹六号，the finals, 燕云十六声额外支持：	* Rainbow Six, The Finals and Where Winds Meet also support:
+* 支持以下分辨率：	* Supported resolutions:
+* 游戏退出后再生成视频以提升性能	* Generate videos after exiting the game for better performance
+* 该功能在游戏默认显示设置下效果最佳	* Works best with the game's default display settings
+*游戏退出后再生成视频以提升性能	* Generate videos after exiting the game for better performance
+10秒	10 s
+15秒	15 s
+30分钟	30 min
+60分钟	60 min
+90分钟	90 min
+Apex英雄	Apex Legends
+CD触发	CD trigger
+NPU 加速库正在下载，请稍后再试。	NPU acceleration library is downloading, please try again later.
+下拉菜单	Dropdown menu
+下载请求失败: ${W.message}	Download request failed: ${W.message}
+任务失败	Task failed
+任务完成	Task complete
+储存空间不足，高光视频生成失败	Not enough storage, highlight video generation failed
+关闭高光时刻失败	Failed to turn off Highlights
+关闭高光时刻失败: ${(v==null?void 0:v.message)||	Failed to turn off Highlights: ${(v==null?void 0:v.message)||
+关闭高光时刻失败，错误代码：${v.error_code}	Failed to turn off Highlights, error code: ${v.error_code}
+关闭高光时刻成功	Highlights turned off
+击倒	Knockdown
+击杀	Kill
+击毁	Destroyed
+击败	Defeated
+刀塔2	Dota 2
+分享至	Share to
+切换到手动录制失败	Failed to switch to manual recording
+切换失败: ${(g==null?void 0:g.message)||	Switch failed: ${(g==null?void 0:g.message)||
+切换失败，错误代码：${g.error_code}	Switch failed, error code: ${g.error_code}
+切换成功	Switched
+初始化失败:	Initialization failed:
+初始化游戏列表失败:	Failed to load game list:
+删除视频失败	Failed to delete video
+删除视频失败，错误代码：${p.error_code}	Failed to delete video, error code: ${p.error_code}
+删除视频失败，错误代码：${we.error_code}	Failed to delete video, error code: ${we.error_code}
+删除视频时发生错误: ${(ie==null?void 0:ie.message)||	Error deleting video: ${(ie==null?void 0:ie.message)||
+删除视频时发生错误: ${(we==null?void 0:we.message)||	Error deleting video: ${(we==null?void 0:we.message)||
+删除视频时发生错误: ${p.message||	Error deleting video: ${p.message||
+加载视频失败	Failed to load video
+助攻	Assist
+反恐精英2	Counter-Strike 2
+取消生成失败，错误代码：${me.error_code}	Cancel generation failed, error code: ${me.error_code}
+取消生成成功	Generation canceled
+命中	Hit
+命运2	Destiny 2
+坦克世界	World of Tanks
+堡垒之夜	Fortnite
+复古	Retro
+多杀	Multi-kill
+失败	Failed
+守望先锋	Overwatch
+完成	Done
+小视频文件不存在。	Clip file doesn't exist.
+已录制：	Recorded:
+已选择	Selected
+延迟视频生成	Delay video generation
+开启录制失败	Failed to start recording
+开启高光时刻失败	Failed to turn on Highlights
+开启高光时刻失败，错误代码：${v.error_code}	Failed to turn on Highlights, error code: ${v.error_code}
+开始高光时刻成功	Highlights turned on
+彩虹六号:围攻	Rainbow Six Siege
+性能 加速已关闭	Performance acceleration off
+性能 加速已开启	Performance acceleration on
+性能 加速库下载失败，请重新开启性能加速	Performance acceleration library download failed, please turn on performance acceleration again
+性能 加速库下载完成	Performance acceleration library downloaded
+性能 加速库下载开始	Performance acceleration library download started
+性能加速	Performance acceleration
+性能加速可以提升 AI 事件检测算法的运行速度，需要下载相应加速库文件才可以正常使用。	Performance acceleration speeds up the AI event detection algorithm; it requires downloading an acceleration library.
+战地风云2042	Battlefield 2042
+战舰世界	World of Warships
+手动录制	Manual recording
+手动录制失败	Manual recording failed
+手柄模式下部分特征不可用，暂不支持”挑战“	Some features are unavailable in controller mode; "Challenge" not supported yet
+打开文件夹	Open folder
+拿下	Takedown
+接口调用失败：	API call failed:
+接口返回值格式不正确或 data 为空	API returned invalid format or empty data
+撞击	Ram
+播放	Play
+文件被占用	File in use
+无畏契约（瓦龙兰特）	Valorant
+日期	Date
+是否下载 NPU 加速库？	Download the NPU acceleration library?
+是否关闭高光时刻？	Turn off Highlights?
+是否切换到手动录制？	Switch to manual recording?
+是否切换到自动录制？	Switch to auto recording?
+是否删除该高光时刻？	Delete this highlight?
+是否取消生成该高光时刻？	Cancel generating this highlight?
+是否开启高光时刻？	Turn on Highlights?
+是否清空高光库？	Clear the highlight library?
+显示通知	Show notifications
+显示通知已${W?	Notifications ${W?
+暴击惩戒交锋	Crit/Smite clash
+最后一击	Last hit
+未知	Unknown
+未知的 性能 状态	Unknown performance status
+未知错误	Unknown error
+杰出技术	Outstanding play
+极客	Geek
+梦幻	Dreamy
+此操作无法撤销，该高光时刻视频将删除。	This can't be undone; the highlight video will be deleted.
+此操作无法撤销，该高光时刻视频将取消生成。	This can't be undone; generation of this highlight will be canceled.
+此操作无法撤销，高光库中的所有视频将被永久删除。	This can't be undone; all videos in the highlight library will be permanently deleted.
+死亡	Death
+永劫无间	Naraka: Bladepoint
+没有找到要取消的视频信息	Video info to cancel not found
+法术	Spell
+消灭	Eliminate
+淘汰	Eliminated
+清空视频失败，错误代码：${ie.error_code}	Failed to clear videos, error code: ${ie.error_code}
+清空高光库失败，错误代码：${c.error_code}	Failed to clear highlight library, error code: ${c.error_code}
+清空高光库失败，错误代码：${resp.error_code}	Failed to clear highlight library, error code: ${resp.error_code}
+清空高光库时发生错误	Error clearing highlight library
+游戏识别	Game detection
+爆头	Headshot
+生成视频错误	Video generation error
+确认删除	Confirm delete
+确认取消	Confirm cancel
+确认清空	Confirm clear
+碰吃杠立直	Pon/Chi/Kan/Riichi
+穿越火线	CrossFire
+系统异常: ${W.error_message}	System error: ${W.error_message}
+素材下载失败	Asset download failed
+素材文件不存在。	Asset file doesn't exist.
+网络连接不可用，请检查连接后重试。	Network unavailable, please check your connection and retry.
+网络连接不稳定，请检查连接后重试。	Network unstable, please check your connection and retry.
+胜利	Victory
+自动录制	Auto recording
+英雄联盟	League of Legends
+获取录制设置数据失败:	Failed to get recording settings:
+获取游戏列表失败:	Failed to get game list:
+获取视频失败:	Failed to get video:
+获取高光视频失败	Failed to get highlight videos
+街霸6	Street Fighter 6
+视频	Videos
+视频删除成功	Video deleted
+视频加载中	Loading video
+视频延迟生成功能已${W?	Delayed video generation ${W?
+视频延迟生成功能已${a?	Delayed video generation ${a?
+视频清空成功	Videos cleared
+设置 性能 加速失败，请重试	Failed to set performance acceleration, please retry
+设置失败，请重试	Setting failed, please retry
+设置选中事件失败:	Failed to set selected events:
+请检查储存空间后重试。	Check storage space and retry.
+请求素材下载失败:	Asset download request failed:
+超现实	Surreal
+进球	Goal
+连击	Combo
+连招奥义	Ultimate combo
+重击	Heavy hit
+高光库	Highlight library
+高光库已清空	Highlight library cleared
+高光时刻功能关闭失败！	Failed to turn off Highlights!
+高光时刻功能开启失败！	Failed to turn on Highlights!
+高光时刻无法启用，请检查显卡状态	Highlights can't be enabled, please check GPU status
+高光时刻正在录制生成中，若需要关闭高光时刻，请先结束手动录制。	Highlights are being recorded; to turn off Highlights, stop manual recording first.
+高光时刻正在录制生成中，若需要关闭，则正在录制生成的视频可能无法保存。	Highlights are being recorded; if you turn it off, videos being generated may not be saved.
+高光时刻正在录制生成中，若需要开始手动录制，则当前高光时刻失效，正在录制生成的视频可能无法保存。	Highlights are being recorded; starting manual recording will stop current highlights and videos being generated may not be saved.
+高光时刻正在录制生成中，若需要开始自动录制，请先结束手动录制。	Highlights are being recorded; to start auto recording, stop manual recording first.
+高光时刻生成时对资源有一定占用。由该功能生成的视频，只能用于个人欣赏、交流、介绍等非商业非营利的使用。	Generating highlights uses some resources. Videos made with this feature are for personal, non-commercial use only.
+高光视频删除失败	Failed to delete highlight video
+高光视频生成失败	Highlight video generation failed
+高光设置	Highlight settings
+高燃	Hype
+鬼畜	Meme
+黑神话悟空	Black Myth: Wukong
+退出	Exit
+ 充值成功！	 Top-up successful!
+ 和	 and
+ 唤醒ta后使用更多桌宠功能 	 Wake it up to use more desktop pet features
+ 对话信息由AI生成，不代表官方立场 	 Chat content is AI-generated and doesn't represent the official position
+ 消耗	 Cost
+ 登录后使用 	 Use after signing in
+ 逗逗游戏伙伴提供技术支持 	 Powered by DouDou game companion
+ 阅读并确认 	 Read and confirm
+ ，发送语音，就可以收到桌宠的回复啦	 , send voice and the desktop pet will reply
+ ，开始录制语音，再按一下 	 , start recording voice, press again
+${t}天${a.toString().padStart(2,	${t}d ${a.toString().padStart(2,
+${t}天${n.toString().padStart(2,	${t}d ${n.toString().padStart(2,
+${t}日${a.toString().padStart(2,	${t}d ${a.toString().padStart(2,
+${t}日${n.toString().padStart(2,	${t}d ${n.toString().padStart(2,
+)}小时	)}h
+*仅限支付宝支付	*Alipay only
+.net环境异常，请手动下载.net7及以上环境	.NET environment error, please manually install .NET 7 or later
+5s后关闭窗口	Window closes in 5 s
+HakkoAI，你的AI游戏伙伴	HakkoAI, your AI game companion
+H币充值	H-coin top-up
+QQ或邮箱	QQ or email
+—— 对话信息由AI生成，不代表官方立场 ——	—— Chat content is AI-generated and doesn't represent the official position ——
+◡´･๑)，敬请期待哦	◡´･๑), stay tuned
+《逗卡服务协议》	"DouCard Service Agreement"
+《逗卡自动续费服务规则》	"DouCard Auto-Renewal Rules"
+一键领取	Claim all
+下一个话题：	Next topic:
+下次续费日期	Next renewal date
+下次续费金额	Next renewal amount
+不再提醒	Don't remind again
+不可跳转	Can't open
+不限	Unlimited
+中文	Chinese
+主线剧情列表	Main story list
+主线剧情和挑战任务	Main story and challenge tasks
+主线故事	Main story
+举报	Report
+举报 	Report
+举报成功	Reported
+二维码将在	QR code will expire in
+亲密	Intimacy
+亲密度+	Intimacy +
+亲密等级说明 	Intimacy level info
+亲密等级达到	Intimacy level reached
+人获得	 people earned
+人设	Persona
+什么是晶钻？	What are crystals?
+什么是电量值？	What is energy?
+仅有	Only
+今天到期	Expires today
+任务	Tasks
+任务成就	Achievements
+会员中心	Member center
+位点亮的人	 people unlocked
+余额不足	Insufficient balance
+你为什么来地球	Why did you come to Earth?
+你好	Hello
+你是第 	You are No.
+你的伙伴：	Your companion:
+你还没有邮件	No mail yet
+你还没有领取ai游戏伙伴，快去登录吧	You haven't claimed your AI game companion yet, go sign in
+你还没有领取ai游戏伙伴，快去绑定手机号吧	You haven't claimed your AI game companion yet, go link your phone number
+使用	Use
+使用中	In use
+使用成功	Used successfully
+使用逗币在商城里购买电池，为次元枢纽充电。	Use Dou coins to buy batteries in the store and charge the Dimension Hub.
+使用道具	Use item
+保存到本地	Save locally
+保存并分享	Save and share
+保留付费	Keep paid
+停留时长	Time spent
+充值前余额	Balance before top-up
+充值协议	Top-up agreement
+充值后余额	Balance after top-up
+充值帐号	Top-up account
+充值开通	Top up to activate
+充值成功!	Top-up successful!
+充值方式	Payment method
+充值明细	Top-up details
+免费	Free
+免费领取礼包失败	Failed to claim free gift pack
+免费领取礼包成功	Free gift pack claimed
+免费领取道具成功	Free item claimed
+全部配置	All configs
+关闭TA	Close it
+关闭后无法享受自动续费功能,逗卡可能会过期哦！	After turning off you can't use auto-renewal, and your DouCard may expire!
+内容由AI生成，不能保证完全可信	Content is AI-generated and may not be fully reliable
+分享 	Share
+切换模型失败	Failed to switch model
+切换皮肤	Change skin
+初始皮肤	Default skin
+到期时间：{1}	Expires: {1}
+刷新成功	Refreshed
+刷新时间：	Refresh time:
+刷新页面	Refresh page
+加料版	Extra edition
+勋章	Badges
+卸下	Unequip
+原价：	Original price:
+去任务	Go to tasks
+去充值	Top up
+去完成	Complete
+去背包查看	View in backpack
+反馈成功	Feedback sent
+发布时间	Publish time
+发生了异常	An error occurred
+发送耗时	Send time
+取消方法:通过手机【设置】点击【Apple ID】→在账户设置页面点击【订阅】→取消逗逗游戏伙伴逗卡的订阅即可。	To cancel: on your phone open Settings → Apple ID → Subscriptions, then cancel the DouDou game companion DouCard subscription.
+取消自动扣费	Cancel auto-pay
+只看未拥有形象	Show only unowned looks
+可使用次数：无限	Uses: unlimited
+可解锁	Unlockable
+可购	Available
+名称：{0}	Name: {0}
+唤醒TA	Wake it up
+商品补货中	Restocking
+商城礼包	Store gift packs
+商城购买	Store purchase
+商城购买礼包可获得逗币	Buy gift packs in the store to get Dou coins
+商城道具	Store items
+啊，我是因为追一只毛线球，跑到了箱子里，醒来就到这里了	Ah, I chased a ball of yarn into a box, and when I woke up I was here
+图鉴	Collection
+在任何时候，点击这个按键可以让AI伙伴听你说话，说话结束需再次点击哦	Click this button anytime to let your AI companion listen; click again when you're done talking
+在对目前的对话不满意时，可以点击这个按键快速打断队员的话	If you're not happy with the current conversation, click this button to interrupt your teammate
+在背包页	In backpack
+基本信息	Basic info
+基础任务	Basic tasks
+增加天数	Add days
+复制图片	Copy image
+复制失败	Copy failed
+复制并分享	Copy and share
+天后到期	 days until expiry
+奖励只可领取一次	Rewards can only be claimed once
+如何增加电量值？	How to increase energy?
+如何获取晶钻？	How to get crystals?
+如何获得逗币	How to get Dou coins
+完成任务可获得逗币	Complete tasks to get Dou coins
+完成任务或购买通行证可获得逗币	Complete tasks or buy a pass to get Dou coins
+官方	Official
+实际支付	Amount paid
+对话按键设置	Chat button settings
+屏幕分辨率	Screen resolution
+已入账	Credited
+已入账 	Credited
+已复制到剪贴板	Copied to clipboard
+已完成支付	Payment complete
+已有	Owned
+已经在用啦	Already in use
+已购买	Purchased
+已连续签到	Consecutive check-ins
+已领取	Claimed
+开售	On sale
+开售时间	Sale time
+开始挑战	Start challenge
+开通失败	Activation failed
+开通时间	Activated on
+开通来源	Activation source
+开通记录	Activation records
+开通逗卡	Get DouCard
+开通逗卡可领取	Get DouCard to claim
+当前亲密等级	Current intimacy level
+当前版本太低啦，您需要升级至最新版本才能正常使用	This version is too old; update to the latest version to use it
+当前网络不可用,请检查你的网络	Network unavailable, please check your network
+当前选中	Selected
+微信	WeChat
+微信/支付宝签约:	WeChat/Alipay subscription:
+快捷键	Hotkeys
+怀旧版	Classic edition
+您尚未拥有该	You don't own this
+您暂未拥有该角色，是否消耗	You don't own this character yet. Spend
+您的背包空空如也，快去商城看看吧！	Your backpack is empty, check out the store!
+懂游戏，更懂你	Knows games, knows you better
+成功复制到剪贴板	Copied to clipboard
+我来自遥远的猫猫星，我们那里的猫猫比地球上的猫猫大好多哦，到处都是毛线球和可爱的小鱼，大家都可以活几千年呢	I come from the faraway Cat Planet. Cats there are much bigger than on Earth, there are yarn balls and cute little fish everywhere, and everyone lives for thousands of years
+我的脑子要烧掉啦！请勿频繁发送消息o(╥﹏╥)o	My brain is overheating! Please don't send messages so often o(╥﹏╥)o
+打开后在队员未唤醒状态，保持推送消息通知	When on, keep push notifications while the companion is asleep
+打开后，使用直播工具进行窗口采集时，队员就可以出现在直播界面中啦，但在部分游戏中点击队员会跳出画面	When on, the companion appears in your stream when capturing a window with streaming tools, but clicking it may exit fullscreen in some games
+打开后，角色会在你打游戏时主动和你对话	When on, the character talks to you while you're gaming
+打开后，角色会在你没打游戏的时候主动和你对话	When on, the character talks to you when you're not gaming
+打开后，角色发给你的短信消息显示内容详情	When on, show message content from the character
+打开后，角色给你发语音消息时播放声音，发短信时播放提示音	When on, play sound for voice messages and a notification sound for text messages
+打开后，队员会帮你寻找视频游戏攻略	When on, the companion finds video game guides for you
+打开后，队员会置顶于屏幕上方，一直陪伴你!	When on, the companion stays on top of the screen, always with you!
+打开后，队员可以识别正在进行的游戏画面中的文字内容，从而更好地帮助你哦	When on, the companion can read text in your game screen to help you better
+打断对话设置	Interrupt chat settings
+扫码下载	Scan to download
+拥有	Owned
+拯救者专属	Legion exclusive
+持续开放中	Ongoing
+按一下 	Press
+按最新排序	Sort by newest
+按热度排序	Sort by popularity
+挑战	Challenges
+推荐答复：	Suggested replies:
+插件	Plugin
+摸头按键设置	Head-pat key settings
+摸头是对队员表达满意的方式，可以用鼠标点击TA的头，或者按这个按键	Head-patting shows your companion you're happy; click its head with the mouse or press this key
+播放主动对话的声音	Play sound for proactive chats
+操作系统	Operating system
+操作系统版本	OS version
+支付即视为同意	Paying means you agree to
+支付宝	Alipay
+支付服务	Payment service
+支付金额	Payment amount
+支持单键或双键，如果玩原神的话建议设置成双键哦~点击输入框，按你想要的按键即可修改快捷键	Single or double keys supported; for Genshin Impact we suggest double keys~ Click the box and press the keys you want
+收取消息失败	Failed to receive messages
+放入背包	Put in backpack
+故事	Stories
+教教我	Teach me
+敬请期待～	Coming soon~
+数据异常	Data error
+数据异常失败	Data error
+数量：	Quantity:
+新手引导	Beginner guide
+新皮肤	New skin
+日本語	日本語
+昨天	Yesterday
+昨日	Yesterday
+是否唤醒游戏伙伴	Wake up the game companion?
+晶钻	Crystals
+晶钻余额	Crystal balance
+晶钻充值	Crystal top-up
+晶钻可以通过充值和活动获取。	Crystals can be obtained through top-ups and events.
+晶钻是心影市内的通用货币，较为珍贵，用途多样。	Crystals are the precious general currency of Heart Shadow City, with many uses.
+暂停中	Paused
+暂无充值记录	No top-up records
+暂无开通记录	No activation records
+月	Month
+有效期至	Valid until
+服务协议	Service agreement
+未完成	Incomplete
+未开通	Not activated
+未拥有	Not owned
+未激活消息推送	Push notifications not activated
+权益对比	Benefits comparison
+条消息	 messages
+来源	Source
+根据苹果公司规定,你需要到苹果设备上,登录你开通自动续费服务的ApplelD来取消续费。	Per Apple's rules, you need to cancel renewal on an Apple device signed in with the Apple ID that subscribed.
+档案	Profile
+模型加载失败，请尝试其他角色	Model failed to load, please try another character
+次	times
+欢迎各位大大留下联系方式,我们会及时回复你的反馈	Leave your contact info and we'll reply to your feedback promptly
+正在加载中...	Loading...
+正在加载模型...	Loading model...
+正在生成新的二维码	Generating a new QR code
+每日登录即可领取奖励，需连续签到才可累计连续签到天数，若中断，则签到天数清零	Log in daily to claim rewards. Check in consecutively to build your streak; missing a day resets it
+每日福利	Daily perks
+每日签到	Daily check-in
+水印	Watermark
+求个正确答案的来源吧，我会努力学东西的	Please share a source for the right answer, I'll keep learning
+没有找到该活动	Event not found
+活动信息查询中	Looking up event info
+活动已结束，请等待返场	Event ended, wait for its return
+活动故事	Event stories
+活动时间	Event time
+活动礼包	Event gift pack
+活动规则	Event rules
+活动页	Event page
+活动页购买	Event page purchase
+浏览器版本	Browser version
+消息通知	Notifications
+清理缓存	Clear cache
+清空失败，请稍后重试	Clear failed, please try again later
+清空成功	Cleared
+清除缓存	Clear cache
+游戏中主动对话	Proactive chat in game
+游戏助手	Game assistant
+游戏助手窗口最小化快捷键	Game assistant minimize hotkey
+游戏外主动对话	Proactive chat outside games
+游戏过程中，可以快速最小化或恢复游戏助手窗口	Quickly minimize or restore the game assistant window while gaming
+激活	Activate
+点亮时刻	Moments
+点击使用	Click to use
+点击刷新后会出现新的话题推荐哦	Click refresh for new topic suggestions
+点击后刷新会出现新的话题推荐哦	Click refresh for new topic suggestions
+点击查看	Click to view
+点击获取	Click to get
+点击获取SSID	Click to get SSID
+点击输入快捷键	Click to enter hotkey
+点击输入框，按你想要的按键即可添加或修改快捷键哦	Click the box and press the keys you want to add or change the hotkey
+点赞 	Like
+点赞失败	Like failed
+物品数量	Item count
+物种	Species
+狠心取消	Cancel anyway
+生成分享图	Create share image
+生效中	Active
+用户	User
+用户信息	User info
+用户信息不存在	User info doesn't exist
+用户取消了操作	User canceled
+用户确认了操作	User confirmed
+甩个链接	Drop a link
+电量+	Energy +
+登录后使用	Use after signing in
+登录失败	Sign-in failed
+登录好了	Signed in
+登录提示页	Sign-in prompt
+的对话	's chat
+的对话 	's chat
+皮肤	Skins
+皮肤详情	Skin details
+目前没有更多话题啦，努力产出中(๑･	No more topics for now, working on it (๑･
+直播模式	Streaming mode
+知道了	Got it
+确定刷新话题推荐？	Refresh topic suggestions?
+确认购买	Confirm purchase
+礼包	Gift packs
+立即支付	Pay now
+立即查看	View now
+立即装备	Equip now
+站内信	Inbox
+筛选条件过于严格，没有满足要求的角色啦	Filters too strict, no matching characters
+绑定手机号使用	Link phone number to use
+继续代表您同意使用由逗逗游戏伙伴提供的AI服务	Continuing means you agree to use AI services provided by DouDou game companion
+续费开通	Renew
+综合排序	Overall sort
+网络异常	Network error
+网络异常失败	Network error
+置顶队员	Pin companion on top
+聊天会消耗电量，当电量值为0时，整个次元枢纽进入休眠状态，所有角色进入梦乡，不能再聊天。	Chatting uses energy. When energy is 0, the whole Dimension Hub goes to sleep, all characters fall asleep and can't chat.
+聊天记录多选不能超过20条	You can select up to 20 chat messages
+联名	Collab
+背包	Backpack
+自动续费签约会在当前订阅期到期前24小时内发起扣款详情请以各签约平台实际扣款时间为准	Auto-renewal charges within 24 hours before the current subscription ends; see each platform for exact charge time
+自定义信息	Custom info
+至少选一个举报理由哦	Select at least one report reason
+至少选一个调教理由哦	Select at least one training reason
+获取	Get
+获取主页面信息失败	Failed to get main page info
+获取信息失败	Failed to get info
+获取历史消息失败	Failed to get chat history
+获取礼包详情失败	Failed to get gift pack details
+获取背包列表失败	Failed to get backpack list
+获取道具详情失败	Failed to get item details
+装备	Equip
+装备失败	Equip failed
+装备成功	Equipped
+角色	Characters
+角色广场	Character plaza
+角色资料	Character profile
+角色页面	Character page
+解析失败	Parse failed
+解析成功	Parsed
+解锁	Unlock
+订单编号	Order number
+让我变得更好吧	Help me get better
+设备型号	Device model
+设置成功	Set successfully
+语音	Voice
+请使用微信扫二维码完成支付	Scan the QR code with WeChat to pay
+请使用支付宝扫二维码完成支付	Scan the QR code with Alipay to pay
+请先登录	Please sign in first
+请先绑定手机号	Please link your phone number first
+请扫二维码完成支付	Scan the QR code to pay
+请稍候再试	Please try again later
+请输入文字	Type a message
+请输入详细的举报理由和遇到的问题	Enter detailed report reasons and the problem you met
+调教 	Train
+购买成功	Purchase successful
+购买此角色	Buy this character
+购买皮肤	Buy skin
+购买礼包	Buy gift pack
+购买角色	Buy character
+购买道具	Buy item
+资源下载中...	Downloading resources...
+距离活动结束	Time until event ends
+距离活动结束：	Time until event ends:
+跳转	Go
+跳转外部网页	Open external page
+身材	Body
+辛苦大大留下更好、更正确的答案吧	Please leave a better, more accurate answer
+还没有达成成就，快去任务页面看看吧～	No achievements yet, check the tasks page~
+进行中：你觉得地球怎么样	In progress: What do you think of Earth?
+连接断开	Disconnected
+退出登录	Sign out
+退出登录失败	Sign-out failed
+选择支付方式	Choose payment method
+逗卡	DouCard
+逗卡 连续包季	DouCard quarterly subscription
+逗卡{0}到期	DouCard expires {0}
+逗卡中心	DouCard center
+逗卡已离开你{0}天	DouCard has been gone for {0} days
+逗卡已陪伴{0}天	DouCard has been with you for {0} days
+逗卡每日福利	DouCard daily perks
+逗卡类型	DouCard type
+逗卡自动续费签约在逗卡时长到期前24小时内发起扣款,续费后自动扣费日期顺延	DouCard auto-renewal charges within 24 hours before expiry; the next charge date moves forward after renewal
+逗币	Dou coins
+逗币+	Dou coins +
+逗币余额不足	Not enough Dou coins
+逗币充值	Dou coin top-up
+逗币可通过充值或者做任务获取哦～	Get Dou coins by topping up or completing tasks~
+逗币礼包	Dou coin gift pack
+逗币购买	Dou coin purchase
+逗逗游戏伙伴提供技术支持	Powered by DouDou game companion
+逗逗，你的AI游戏伙伴	DouDou, your AI game companion
+逗钻	Dou diamonds
+逗钻不足	Not enough Dou diamonds
+通关奖励	Clear rewards
+通知显示消息详情	Show message details in notifications
+通行证	Pass
+通过完成任务解锁，快去「任务」看看吧	Unlock by completing tasks, check "Tasks"
+道具	Items
+道具列表	Item list
+配置信息	Config info
+重启续费	Restart renewal
+重启自动续费	Restart auto-renewal
+重新付费	Pay again
+长期	Permanent
+队员	Companions
+队员的回忆	Companion memories
+队员输出语音	Companion voice output
+限定	Limited
+限时免费获取	Free for limited time
+限时活动获取	Limited-time event reward
+限时特惠	Limited-time deal
+限时通行证获取	Limited-time pass reward
+隐私	Privacy
+页面加载中...	Loading page...
+预览	Preview
+领取	Claim
+领取内容	Rewards
+领取成功	Claimed
+额外送	Bonus
+首页唤醒按钮	Home wake button
