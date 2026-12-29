@@ -24,7 +24,10 @@ import subprocess
 import sys
 import time
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+FROZEN = getattr(sys, "frozen", False)  # running as the packaged LegionTweak.exe
+HERE = os.path.dirname(sys.executable if FROZEN else os.path.abspath(__file__))
+# translations bundled inside the exe; a translations folder next to it takes priority
+BUNDLED = getattr(sys, "_MEIPASS", HERE)
 DEFAULT_DIR = r"C:\Program Files (x86)\Lenovo\LegionZone"
 BACKUP_ROOT = os.path.join(os.environ.get("ProgramData", r"C:\ProgramData"), "LegionZoneEnglish", "backup")
 PROCESSES = ("LegionZone.exe", "LZMain.exe")
@@ -44,11 +47,12 @@ def is_admin():
 
 
 def relaunch_as_admin():
-    args = " ".join(f'"{a}"' for a in [os.path.abspath(__file__)] + sys.argv[1:])
+    script = [] if FROZEN else [os.path.abspath(__file__)]
+    args = " ".join(f'"{a}"' for a in script + sys.argv[1:])
     rc = ctypes.windll.shell32.ShellExecuteW(None, "runas", sys.executable, args, HERE, 1)
     if rc <= 32:
         sys.exit("Administrator rights are needed to change files in Program Files.")
-    sys.exit(0)
+    os._exit(0)  # the elevated copy takes over; close this window
 
 
 def find_version_dir(base):
@@ -76,7 +80,10 @@ def target_files(vdir):
 
 def load_translations():
     mapping = {}
-    for path in sorted(glob.glob(os.path.join(HERE, "translations", "*.tsv"))):
+    tdir = os.path.join(HERE, "translations")
+    if not glob.glob(os.path.join(tdir, "*.tsv")):
+        tdir = os.path.join(BUNDLED, "translations")
+    for path in sorted(glob.glob(os.path.join(tdir, "*.tsv"))):
         for line in open(path, encoding="utf-8-sig"):
             line = line.rstrip("\r\n")
             if not line or line.startswith("#") or "\t" not in line:
@@ -179,22 +186,48 @@ def status(vdir):
     print("English patch: " + (f"installed ({n} files changed)" if n else "not installed"))
 
 
+def menu():
+    """Shown when the exe is double-clicked without arguments."""
+    print("Legion Tweak - Legion Zone in English\n")
+    print("  1  Install English")
+    print("  2  Restore original (Chinese)")
+    print("  3  Show status")
+    print("  4  Exit\n")
+    choice = input("Choose 1-4: ").strip()
+    return {"1": "install", "2": "restore", "3": "status"}.get(choice)
+
+
 def main():
-    ap = argparse.ArgumentParser(description="Legion Zone English patch")
-    ap.add_argument("action", choices=["install", "restore", "status"])
+    ap = argparse.ArgumentParser(description="Legion Tweak - Legion Zone English patch")
+    ap.add_argument("action", nargs="?", choices=["install", "restore", "status"])
     ap.add_argument("--dir", default=DEFAULT_DIR)
     ap.add_argument("--no-restart", action="store_true")
     a = ap.parse_args()
-    vdir = find_version_dir(a.dir)
-    if a.action == "status":
-        return status(vdir)
-    if not is_admin():
-        relaunch_as_admin()
+    # pause before closing when started by double-click, so the result can be read
+    interactive = (a.action is None or FROZEN) and not a.no_restart
     try:
+        if a.action is None:
+            a.action = menu()
+            if a.action is None:
+                return
+            if a.action != "status" and not is_admin():
+                sys.argv.append(a.action)
+                relaunch_as_admin()
+        vdir = find_version_dir(a.dir)
+        if a.action == "status":
+            return status(vdir)
+        if not is_admin():
+            relaunch_as_admin()
         (install if a.action == "install" else restore)(vdir, not a.no_restart)
+    except SystemExit as e:
+        if e.code not in (0, None):
+            print(e.code)
     finally:
-        if sys.stdin and sys.stdin.isatty() and "--no-restart" not in sys.argv:
-            input("\nPress Enter to close...")
+        if interactive:
+            try:
+                input("\nPress Enter to close...")
+            except EOFError:
+                pass
 
 
 if __name__ == "__main__":

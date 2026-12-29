@@ -23,25 +23,32 @@ Some text will stay Chinese:
 ## Requirements
 
 - Windows 10/11 with Legion Zone installed
-- [Python 3](https://www.python.org/downloads/) (tick "Add Python to PATH" when installing)
 - Tested with Legion Zone **3.0.1.12093**. Other versions will mostly work: every text that is still the same gets translated.
 
 ## Install
 
-1. Download this repository (green **Code** button → **Download ZIP**) and extract it.
-2. Double-click **`install.bat`** and click **Yes** on the admin prompt.
+1. Download **`LegionTweak.exe`** from the [latest release](https://github.com/AzimSoufiane/legiontweak/releases/latest).
+2. Double-click it, click **Yes** on the admin prompt, and choose **1  Install English**.
 
 Legion Zone closes, gets patched, and opens again in English.
 
+Windows SmartScreen may warn that the app is from an unknown publisher, because the exe isn't code-signed. Click **More info → Run anyway**, or use the Python version below if you prefer to run the source yourself.
+
+### Without the exe (Python)
+
+Install [Python 3](https://www.python.org/downloads/) (tick "Add Python to PATH"), download this repository (**Code → Download ZIP**), extract it and double-click **`install.bat`**.
+
 ## Restore the original
 
-Double-click **`restore.bat`**. The original Chinese files are copied back from the backup in `C:\ProgramData\LegionZoneEnglish\backup`.
+Run `LegionTweak.exe` and choose **2  Restore original**, or double-click **`restore.bat`**. The original Chinese files are copied back from the backup in `C:\ProgramData\LegionZoneEnglish\backup`.
 
 ## After a Legion Zone update
 
-Updates replace the patched files with new Chinese ones. Run `install.bat` again after updating. To stay in English without redoing this, turn off auto-update in Legion Zone's settings ("Enable auto-update").
+Updates replace the patched files with new Chinese ones. Run `LegionTweak.exe` (or `install.bat`) again after updating. To stay in English without redoing this, turn off auto-update in Legion Zone's settings ("Enable auto-update").
 
 ## Command line
+
+`LegionTweak.exe` takes the same options as the script:
 
 ```
 python lz_english.py install     apply the translation
