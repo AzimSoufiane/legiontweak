@@ -4,7 +4,7 @@
 
 > Not affiliated with or endorsed by Lenovo. Use at your own risk. Your original files are backed up and can be restored anytime.
 
-[![Build release](https://github.com/AzimSoufiane/legiontweak/actions/workflows/release.yml/badge.svg)](https://github.com/AzimSoufiane/legiontweak/actions/workflows/release.yml)
+[![Build release](https://github.com/AzimSoufiane/legiontweak/actions/workflows/release.yml/badge.svg)](https://github.com/AzimSoufiane/legiontweak/actions/workflows/release.yml) [![VirusTotal](https://img.shields.io/badge/VirusTotal-2%2F70-brightgreen)](https://www.virustotal.com/gui/file/a4fd9224345d7ed24f62fe6fd8100a01d55647a008c75831ffefe4e8441d49f6)
 
 ## What it does and doesn't do
 
@@ -70,7 +70,11 @@ gh attestation verify LegionTweak.exe --repo AzimSoufiane/legiontweak
 certutil -hashfile LegionTweak.exe SHA256
 ```
 
-Some antivirus engines flag exes made with PyInstaller (the tool that packages Python scripts into an exe) as suspicious even when they're harmless. If yours does, check the attestation above, or run the Python version from source instead.
+### Antivirus scan
+
+[VirusTotal report for v1.0.1](https://www.virustotal.com/gui/file/a4fd9224345d7ed24f62fe6fd8100a01d55647a008c75831ffefe4e8441d49f6): **2 of 70** engines flag it.
+
+Those are false positives. Exes made with PyInstaller (the tool that packages Python scripts into an exe) are often flagged by a few heuristic engines because of how PyInstaller unpacks itself, even when the program is harmless. If you'd rather not rely on the exe, check the attestation above, or run the Python version from source instead.
 
 ### Without the exe (Python)
 
