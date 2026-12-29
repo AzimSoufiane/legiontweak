@@ -20,7 +20,7 @@ The few Chinese labels left on the home screen (the search box, the radar chart,
 **It does:**
 
 - Change interface text in Legion Zone's own folder (`Program Files (x86)\Lenovo\LegionZone`), nothing else on your system
-- Back up every file before changing it, to `C:\ProgramData\LegionZoneEnglish\backup`
+- Back up every file before changing it, to `C:\ProgramData\LegionZoneEnglish\backup`, a folder only administrators can change (see [Backups](#backups))
 - Close Legion Zone while patching and reopen it afterwards
 - Undo everything with one click (**Restore original**)
 
@@ -33,7 +33,7 @@ The few Chinese labels left on the home screen (the search box, the radar chart,
 
 It asks for administrator rights only because Windows protects files in `Program Files`.
 
-The whole tool is one readable Python file, [`lz_english.py`](lz_english.py) (about 240 lines), plus the translation table. You're welcome to read it before running it.
+The whole tool is one readable Python file, [`lz_english.py`](lz_english.py) (about 470 lines), plus the translation table. You're welcome to read it before running it.
 
 ## What gets translated
 
@@ -98,6 +98,18 @@ Install [Python 3](https://www.python.org/downloads/) (tick "Add Python to PATH"
 ## Restore the original
 
 Run `LegionTweak.exe` and choose **2  Restore original**, or double-click **`restore.bat`**. The original Chinese files are copied back from the backup in `C:\ProgramData\LegionZoneEnglish\backup`.
+
+## Backups
+
+Before changing a file, Legion Tweak saves the original to `C:\ProgramData\LegionZoneEnglish\backup\<Legion Zone version>`, along with `manifest.json`, which records the SHA-256 checksum of every original.
+
+Legion Tweak copies these files back into `Program Files` as administrator, so it protects them:
+
+- **Only administrators can change the backup.** Before every install or restore, `C:\ProgramData\LegionZoneEnglish` and everything in it is set to: owner Administrators, no inherited permissions, full control for SYSTEM and Administrators, read-only for Users. This also fixes the folder if it already existed with other permissions, for example from an older version. If the permissions can't be set, Legion Tweak stops without changing anything.
+- **Links are refused.** If the backup folder or anything inside it is a symbolic link, junction or hard link, Legion Tweak stops.
+- **Restore only puts back Legion Zone's own interface files.** A backup file is restored only if it's one of the `.js` / `.html` files Legion Tweak translates, inside the Legion Zone version folder, and its checksum matches `manifest.json`. Anything else is skipped and listed, and the backup is then kept instead of deleted.
+- **Backups from v1.0.2 and older** have no `manifest.json`. They still restore, with a warning, using the file name checks only. Running install over one records its checksums.
+- **Crash-safe writes.** Every file (backups, translated files, the manifest, restored files) is written to a temporary file in the same folder, flushed to disk, then swapped in. If the PC crashes or loses power mid-way, each file is either the old version or the new one, never half-written. The backup is only deleted once every file has been restored.
 
 ## After a Legion Zone update
 
