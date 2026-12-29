@@ -6,6 +6,15 @@
 
 [![Build release](https://github.com/AzimSoufiane/legiontweak/actions/workflows/release.yml/badge.svg)](https://github.com/AzimSoufiane/legiontweak/actions/workflows/release.yml) [![VirusTotal](https://img.shields.io/badge/VirusTotal-2%2F70-brightgreen)](https://www.virustotal.com/gui/file/a4fd9224345d7ed24f62fe6fd8100a01d55647a008c75831ffefe4e8441d49f6)
 
+## Before and after
+
+| Before | After |
+|---|---|
+| ![Legion Zone home screen in Chinese](docs/home-before.png) | ![Legion Zone home screen in English](docs/home-after.png) |
+| ![Device Center in Chinese](docs/device-before.png) | ![Device Center in English](docs/device-after.png) |
+
+The few Chinese labels left on the home screen (the search box, the radar chart, the AI companion button) come from Lenovo's servers or are part of images, so they can't be translated locally.
+
 ## What it does and doesn't do
 
 **It does:**

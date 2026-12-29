@@ -119,7 +119,7 @@ ${i}小时${a%60}分钟	${i}h ${a%60}min
 \n      保存监控记录\n    	Save monitoring record
 \n      光效在电脑播放音乐和声音时，跟随节奏和音量变化\n    	Lighting follows the rhythm and volume of music and sound played on the PC
 \n      光效总开关\n      	Lighting master switch
-\n      去变声\n    	Go to voice changer
+\n      去变声\n    	Try it
 \n      去管理\n      	Manage
 \n      去设置\n    	Go to settings
 \n      恭喜你！支付成功！\n    	Congratulations! Payment successful!
@@ -305,7 +305,7 @@ D区	Zone D
 EA游戏路径：EA Games\\	EA games path: EA Games\\
 epic游戏路径：Epic Games\\	Epic games path: Epic Games\\
 FN Profileid 热键：	FN Profileid hotkey:
-Fn+Q切换自定义模式	Fn+Q switches custom mode
+Fn+Q切换自定义模式	Fn+Q: custom mode
 FPS均值	Average FPS
 FPS均值 	Average FPS
 FPS均值不能为空	Average FPS cannot be empty
@@ -387,7 +387,7 @@ XML解析失败或	XML parse failed or
 一月	Jan
 一般	Average
 一键优化	One-click optimize
-一键加速	One-click accelerate
+一键加速	Boost
 一键加速失败，请稍后重试！	One-click acceleration failed, please try again later!
 一键加速失败，请重试！	One-click acceleration failed, please retry!
 一键扫描修复	Scan & repair
@@ -588,7 +588,7 @@ XML解析失败或	XML parse failed or
 关注游戏	Followed games
 关注领专“想”福利	Follow to get perks
 关系图	Relationship graph
-关闭	Close
+关闭	Off
 关闭优惠券弹窗	Close coupon popup
 关闭公告	Close announcement
 关闭后不展示下方配置项	When off, settings below are hidden
@@ -775,7 +775,7 @@ XML解析失败或	XML parse failed or
 去Windows动态光效设置	Go to Windows Dynamic Lighting settings
 去优化	Optimize
 去使用	Use
-去变声	Go to voice changer
+去变声	Try it
 去清理	Clean up
 去管理	Manage
 去管理存储空间	Manage storage
@@ -1953,7 +1953,7 @@ XML解析失败或	XML parse failed or
 移除颜色	Remove color
 程序bug	Software bug
 空间不足，点击去管理已安装的游戏。	Not enough space, click to manage installed games.
-空间管理	Storage management
+空间管理	Storage
 立即	Now
 立即体验	Try now
 立即使用	Use now
@@ -1989,7 +1989,7 @@ XML解析失败或	XML parse failed or
 签约渠道	Signing channel
 管理充电模式	Manage charging mode
 管理已安装的游戏	Manage installed games
-管理磁盘空间与大文件	Manage disk space and large files
+管理磁盘空间与大文件	Disk space & big files
 箭头	Arrow
 箱型图	Box plot
 米哈游启动器	miHoYo launcher
@@ -2087,7 +2087,7 @@ XML解析失败或	XML parse failed or
 自定义模式1	Custom mode 1
 自定义模式切换中，请稍等！	Switching custom mode, please wait!
 自定义模式可以任意调节各项性能参数，但存在硬件损坏风险，使用前请确保您了解相关专业知识及风险！	Custom mode lets you freely adjust performance parameters but risks hardware damage; make sure you understand the knowledge and risks before using it!
-自定义模式快捷键	Custom mode hotkey
+自定义模式快捷键	Mode hotkey
 自定义模式设置	Custom mode settings
 自定义设置	Custom settings
 自定义超频	Custom overclock
