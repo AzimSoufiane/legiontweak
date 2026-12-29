@@ -74,7 +74,13 @@ certutil -hashfile LegionTweak.exe SHA256
 
 [VirusTotal report for v1.0.1](https://www.virustotal.com/gui/file/a4fd9224345d7ed24f62fe6fd8100a01d55647a008c75831ffefe4e8441d49f6): **2 of 70** engines flag it.
 
-Those are false positives. Exes made with PyInstaller (the tool that packages Python scripts into an exe) are often flagged by a few heuristic engines because of how PyInstaller unpacks itself, even when the program is harmless. If you'd rather not rely on the exe, check the attestation above, or run the Python version from source instead.
+The two are Microsoft (`Trojan:Win32/Wacatac.B!ml`) and SecureAge (`Malicious`). The `!ml` suffix means Microsoft's machine-learning model guessed, rather than matching known malware. Exes made with PyInstaller (the tool that packages Python scripts into an exe) often get this kind of heuristic detection because of how PyInstaller unpacks itself, and we believe these two are false positives. Because Microsoft is one of them, **Windows Defender may block the download**.
+
+You don't have to take our word for it:
+
+- Read the source: it's one file, [`lz_english.py`](lz_english.py)
+- Check the build attestation above, which proves the exe was built from that source
+- Or skip the exe and run the Python version from source
 
 ### Without the exe (Python)
 
