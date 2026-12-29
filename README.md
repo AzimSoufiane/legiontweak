@@ -4,7 +4,7 @@
 
 > Not affiliated with or endorsed by Lenovo. Use at your own risk. Your original files are backed up and can be restored anytime.
 
-[![Build release](https://github.com/AzimSoufiane/legiontweak/actions/workflows/release.yml/badge.svg)](https://github.com/AzimSoufiane/legiontweak/actions/workflows/release.yml) [![VirusTotal](https://img.shields.io/badge/VirusTotal-2%2F70-brightgreen)](https://www.virustotal.com/gui/file/a4fd9224345d7ed24f62fe6fd8100a01d55647a008c75831ffefe4e8441d49f6)
+[![Build release](https://github.com/AzimSoufiane/legiontweak/actions/workflows/release.yml/badge.svg)](https://github.com/AzimSoufiane/legiontweak/actions/workflows/release.yml) [![VirusTotal](https://img.shields.io/badge/VirusTotal-1%2F69-brightgreen)](https://www.virustotal.com/gui/file/992f47cb91b898688366dbe536fb8e46b4516d05d8d116d103acd4694b2ddaeb)
 
 ## Before and after
 
@@ -81,9 +81,9 @@ certutil -hashfile LegionTweak.exe SHA256
 
 ### Antivirus scan
 
-[VirusTotal report for v1.0.1](https://www.virustotal.com/gui/file/a4fd9224345d7ed24f62fe6fd8100a01d55647a008c75831ffefe4e8441d49f6): **2 of 70** engines flag it. Every release is a new build with a new hash, so to scan the exact file you downloaded, upload it to [virustotal.com](https://www.virustotal.com/) or search for the SHA-256 from its `.sha256` file.
+[VirusTotal report for v1.0.3](https://www.virustotal.com/gui/file/992f47cb91b898688366dbe536fb8e46b4516d05d8d116d103acd4694b2ddaeb): **1 of 69** engines flags it. Every release is a new build with a new hash, so to scan the exact file you downloaded, upload it to [virustotal.com](https://www.virustotal.com/) or search for the SHA-256 from its `.sha256` file.
 
-The two are Microsoft (`Trojan:Win32/Wacatac.B!ml`) and SecureAge (`Malicious`). The `!ml` suffix means Microsoft's machine-learning model guessed, rather than matching known malware. Exes made with PyInstaller (the tool that packages Python scripts into an exe) often get this kind of heuristic detection because of how PyInstaller unpacks itself, and we believe these two are false positives. Because Microsoft is one of them, **Windows Defender may block the download**.
+The one is SecureAge (`Malicious`). Exes made with PyInstaller (the tool that packages Python scripts into an exe) often get this kind of heuristic detection because of how PyInstaller unpacks itself, and we believe it's a false positive. Microsoft Defender reports v1.0.3 as clean. Older releases were flagged by Microsoft too (`Trojan:Win32/Wacatac.B!ml`, a machine-learning guess), so if Defender blocks an older download, use the latest release.
 
 You don't have to take our word for it:
 
